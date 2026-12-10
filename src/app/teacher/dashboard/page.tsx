@@ -1,12 +1,17 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { requireTeacherTrack } from "@/lib/track-docente";
+import { soloMieMaterie } from "@/lib/materie-docente";
 import { EmptyState } from "@/components/EmptyState";
 import { formatScore } from "@/lib/tracks";
 import { titoloTest } from "@/lib/titoli";
 
 export default async function TeacherDashboardPage() {
-  const { trackId, track } = await requireTeacherTrack();
+  const { trackId, track, materie } = await requireTeacherTrack();
+  // Solo le proprie materie, come negli elenchi: un numero che comprende le
+  // prove di un'altra materia non corrisponde a niente che l'insegnante possa
+  // poi aprire. Vedi src/lib/materie-docente.ts.
+  const mieTest = soloMieMaterie(materie);
 
   // Tutti i numeri di questa pagina sono del corso aperto. Sommare i due
   // darebbe un totale vero e inutile: le prove non si confrontano fra loro,
@@ -15,9 +20,11 @@ export default async function TeacherDashboardPage() {
     prisma.user.count({ where: { role: "STUDENT", track: trackId } }),
     // Di chiunque li abbia creati: la scuola è una, e un insegnante che apre
     // il cruscotto vuole sapere com'è messo il corso, non quanto ha prodotto lui.
-    prisma.test.count({ where: { track: trackId, kind: { in: ["SIMULAZIONE", "ESERCITAZIONE", "UFFICIALE"] } } }),
+    prisma.test.count({
+      where: { track: trackId, kind: { in: ["SIMULAZIONE", "ESERCITAZIONE", "UFFICIALE"] }, ...mieTest },
+    }),
     prisma.attempt.count({
-      where: { status: "SUBMITTED", test: { track: trackId } },
+      where: { status: "SUBMITTED", test: { track: trackId, ...mieTest } },
     }),
     /*
      * Le ultime consegne: aprendo la dashboard la prima domanda è "chi ha fatto
@@ -25,7 +32,7 @@ export default async function TeacherDashboardPage() {
      * Otto righe con una sola query ordinata, non un ricalcolo.
      */
     prisma.attempt.findMany({
-      where: { status: "SUBMITTED", test: { track: trackId } },
+      where: { status: "SUBMITTED", test: { track: trackId, ...mieTest } },
       orderBy: { submittedAt: "desc" },
       take: 8,
       select: {

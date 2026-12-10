@@ -2,6 +2,7 @@ import { cache } from "react";
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { requireTeacher } from "@/lib/permissions";
+import { materieDocente } from "@/lib/materie-docente";
 import { DEFAULT_TRACK, isTrackId, TRACKS, type Track, type TrackId } from "@/lib/tracks";
 
 /*
@@ -30,13 +31,20 @@ export const trackDocenteId = cache(async (userId: string): Promise<TrackId> => 
   return isTrackId(u?.track) ? u.track : DEFAULT_TRACK;
 });
 
-/** Quello che serve a ogni pagina dell'insegnante: chi è e su che corso sta. */
+/**
+ * Quello che serve a ogni pagina dell'insegnante: chi è, su che corso sta e
+ * quali materie insegna (vuoto = tutte; vedi src/lib/materie-docente.ts).
+ */
 export async function requireTeacherTrack(): Promise<{
   session: Awaited<ReturnType<typeof requireTeacher>>;
   trackId: TrackId;
   track: Track;
+  materie: string[];
 }> {
   const session = await requireTeacher();
-  const trackId = await trackDocenteId(session.user.id);
-  return { session, trackId, track: TRACKS[trackId] };
+  const [trackId, materie] = await Promise.all([
+    trackDocenteId(session.user.id),
+    materieDocente(session.user.id),
+  ]);
+  return { session, trackId, track: TRACKS[trackId], materie };
 }

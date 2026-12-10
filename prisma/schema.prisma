@@ -40,6 +40,12 @@ model User {
   // Bloccato sul suo percorso: il selettore sparisce e lo studente vede solo
   // `track`. Serve agli iscritti a un solo corso (es. solo Semestre filtro).
   trackLocked  Boolean  @default(false)
+  // Le materie che un insegnante insegna: vede soltanto i test, i risultati e
+  // le correzioni delle sue. Vuoto = tutte, ed è il caso dell'account della
+  // segreteria, che deve vedere l'intero corso. I valori sono quelli di
+  // Question.subject, cioè i nomi esatti delle materie del percorso (vedi
+  // src/lib/tracks.ts). Su uno studente non ha alcun effetto.
+  materie      String[] @default([])
   createdAt    DateTime @default(now())
 
   testsCreated Test[]           @relation("TestCreator")

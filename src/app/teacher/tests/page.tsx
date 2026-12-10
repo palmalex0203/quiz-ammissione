@@ -2,6 +2,7 @@ import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { questionCountOf, questionCountSelect } from "@/lib/test-questions";
 import { requireTeacherTrack } from "@/lib/track-docente";
+import { soloMieMaterie } from "@/lib/materie-docente";
 import { EmptyState } from "@/components/EmptyState";
 import { togglePublish } from "./actions";
 import { DeleteTestButton } from "./DeleteTestButton";
@@ -24,11 +25,13 @@ type TestRow = Awaited<ReturnType<typeof loadTests>>[number];
  */
 const TIPI_IN_ELENCO = ["UFFICIALE", "SIMULAZIONE", "ESERCITAZIONE"];
 
-async function loadTests(trackId: string, cerca?: string) {
+async function loadTests(trackId: string, materie: string[], cerca?: string) {
   return prisma.test.findMany({
     where: {
       track: trackId,
       kind: { in: TIPI_IN_ELENCO },
+      // Solo le proprie materie: vedi src/lib/materie-docente.ts.
+      ...soloMieMaterie(materie),
       ...(cerca ? { title: { contains: cerca, mode: "insensitive" as const } } : {}),
     },
     orderBy: { createdAt: "desc" },
@@ -44,14 +47,14 @@ export default async function TestsPage({
 }: {
   searchParams: Promise<{ q?: string }>;
 }) {
-  const { session, trackId, track } = await requireTeacherTrack();
+  const { session, trackId, track, materie } = await requireTeacherTrack();
   const { q } = await searchParams;
   const cerca = q?.trim() || undefined;
 
   // Solo i test del corso aperto: sono due programmi diversi, con banche
   // dati e punteggi diversi, e si leggono separatamente. Il filtro è nella
   // query e non qui, così la ricerca cerca dentro il corso giusto.
-  const tests = await loadTests(trackId, cerca);
+  const tests = await loadTests(trackId, materie, cerca);
 
   return (
     <div className="flex flex-col gap-8">

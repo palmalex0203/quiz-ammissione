@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { requireTeacherTrack } from "@/lib/track-docente";
+import { insegna, soloMieMaterie } from "@/lib/materie-docente";
 import type { Prisma } from "@/generated/prisma/client";
 import { EmptyState } from "@/components/EmptyState";
 import { formatScore } from "@/lib/tracks";
@@ -11,8 +12,12 @@ export default async function ResultsPage({
 }: {
   searchParams: Promise<{ studentId?: string; testId?: string; from?: string; to?: string }>;
 }) {
-  const { trackId, track } = await requireTeacherTrack();
+  const { trackId, track, materie } = await requireTeacherTrack();
   const params = await searchParams;
+  // Ogni insegnante vede le sue materie: i test che non ne contengono nessuna
+  // non compaiono né nel filtro né fra le consegne, e dei riepiloghi per materia
+  // restano le righe sue. Vedi src/lib/materie-docente.ts.
+  const mieTest = soloMieMaterie(materie);
 
   // Tutto filtrato sul corso aperto: gli studenti da scegliere, i test da
   // scegliere e le consegne. Le medie per materia che questa pagina calcola
@@ -28,6 +33,7 @@ export default async function ResultsPage({
       where: {
         track: trackId,
         kind: { in: ["SIMULAZIONE", "ESERCITAZIONE", "UFFICIALE"] },
+        ...mieTest,
       },
       orderBy: { title: "asc" },
     }),
@@ -35,7 +41,7 @@ export default async function ResultsPage({
 
   const where: Prisma.AttemptWhereInput = {
     status: "SUBMITTED",
-    test: { track: trackId },
+    test: { track: trackId, ...mieTest },
   };
   if (params.studentId) where.studentId = params.studentId;
   if (params.testId) where.testId = params.testId;
@@ -63,6 +69,10 @@ export default async function ResultsPage({
       select: { attemptId: true, subject: true, correct: true, total: true },
     });
     for (const s of stats) {
+      // Dentro una simulazione completa ci sono tutte le materie dell'esame: di
+      // una prova altrui l'insegnante vede il punteggio dello studente, non il
+      // dettaglio per materia, che non è suo da leggere.
+      if (!insegna(materie, s.subject)) continue;
       const list = statsByAttempt.get(s.attemptId) ?? [];
       list.push({ subject: s.subject, correct: s.correct, total: s.total });
       statsByAttempt.set(s.attemptId, list);

@@ -1,19 +1,21 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
-import { requireTeacher } from "@/lib/permissions";
 import { EmptyState } from "@/components/EmptyState";
 import { testQuestions, type TestQuestionRow } from "@/lib/test-questions";
 import { formatScore } from "@/lib/tracks";
 import { rispostaData } from "@/lib/completion";
+import { requireTeacherTrack } from "@/lib/track-docente";
+import { insegna, puoVedereTest } from "@/lib/materie-docente";
 
 export default async function TestResultsPage({ params }: { params: Promise<{ testId: string }> }) {
   const { testId } = await params;
-  await requireTeacher();
+  const { materie } = await requireTeacherTrack();
 
-  const [test, domande] = await Promise.all([
+  const [test, tutteLeDomande, visibile] = await Promise.all([
     prisma.test.findUnique({ where: { id: testId } }),
     testQuestions(testId),
+    puoVedereTest(testId, materie),
   ]);
 
   // I risultati li vede qualunque insegnante, non solo chi ha creato il test.
@@ -21,9 +23,23 @@ export default async function TestResultsPage({ params }: { params: Promise<{ te
   // i test caricati dagli script risultano creati da un account di servizio, e
   // con il vincolo sul creatore il professore che ha fatto la lezione apriva i
   // risultati della propria esercitazione e trovava «pagina non trovata».
-  if (!test) {
+  //
+  // Vede però soltanto i test che riguardano le sue materie: il controllo sta
+  // qui e non solo negli elenchi, perché questo indirizzo si può aprire anche
+  // senza passare da loro.
+  if (!test || !visibile) {
     notFound();
   }
+
+  /*
+   * Il resoconto per domanda riguarda solo le proprie materie. In una
+   * simulazione completa ci sono tutte e tre le prove dell'esame: a chi insegna
+   * fisica le domande di biologia non servono, e non sono sue da correggere. Il
+   * punteggio di ogni consegna, invece, resta quello intero del test: è il voto
+   * che lo studente ha preso davvero.
+   */
+  const domande = tutteLeDomande.filter((q) => insegna(materie, q.subject));
+  const domandeNascoste = tutteLeDomande.length - domande.length;
 
   const attempts = await prisma.attempt.findMany({
     where: { testId, status: "SUBMITTED" },
@@ -52,7 +68,10 @@ export default async function TestResultsPage({ params }: { params: Promise<{ te
    * Per distinguerle serve il tipo della domanda: a completamento non c'è
    * un'opzione selezionata nemmeno quando la risposta è scritta.
    */
-  const tipoDomanda = new Map(domande.map((q) => [q.id, q.type]));
+  // Di tutte le domande, anche quelle di un'altra materia: i conti accanto a
+  // ogni consegna riguardano il test intero, e per sapere se una risposta è
+  // stata lasciata in bianco serve il tipo della domanda, qualunque sia.
+  const tipoDomanda = new Map(tutteLeDomande.map((q) => [q.id, q.type]));
   const senzaRisposta = (answer: {
     questionId: string;
     selectedOptionId: string | null;
@@ -114,8 +133,11 @@ export default async function TestResultsPage({ params }: { params: Promise<{ te
 
   // Dalla più sbagliata alla meno. A pari errori viene prima quella che in più
   // hanno saltato: anche quella è una domanda su cui tornare.
+  // Il numero è la posizione nel test, non nell'elenco filtrato: è quello che
+  // lo studente ha davanti, e quello di cui si parla a lezione.
+  const numeroNelTest = new Map(tutteLeDomande.map((q, i) => [q.id, i + 1]));
   const questionRows = domande
-    .map((q, i) => ({ question: q, numero: i + 1, stat: answersByQuestion.get(q.id) }))
+    .map((q) => ({ question: q, numero: numeroNelTest.get(q.id) ?? 0, stat: answersByQuestion.get(q.id) }))
     .filter(
       (r): r is { question: TestQuestionRow; numero: number; stat: StatDomanda } =>
         r.stat != null && r.stat.total > 0
@@ -175,8 +197,9 @@ export default async function TestResultsPage({ params }: { params: Promise<{ te
         <div>
           <h2 className="section-title mb-1">Domande più sbagliate</h2>
           <p className="mb-2 text-sm text-muted">
-            Tutte le domande del test, dalla più sbagliata alla meno, su{" "}
-            {attempts.length === 1 ? "una consegna" : `${attempts.length} consegne`}.
+            {domandeNascoste > 0
+              ? `Le domande delle tue materie, dalla più sbagliata alla meno, su ${attempts.length === 1 ? "una consegna" : `${attempts.length} consegne`}. Le altre ${domandeNascoste} sono di un'altra materia.`
+              : `Tutte le domande del test, dalla più sbagliata alla meno, su ${attempts.length === 1 ? "una consegna" : `${attempts.length} consegne`}.`}
           </p>
           <div className="flex flex-col gap-2">
             {questionRows.map(({ question, numero, stat }) => {

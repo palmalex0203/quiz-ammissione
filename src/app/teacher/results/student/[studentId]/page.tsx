@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
-import { requireTeacher } from "@/lib/permissions";
+import { requireTeacherTrack } from "@/lib/track-docente";
+import { insegna, soloMieMaterie } from "@/lib/materie-docente";
 import { TrendChart } from "./TrendChart";
 import { EmptyState } from "@/components/EmptyState";
 import { formatScore } from "@/lib/tracks";
@@ -12,7 +13,7 @@ export default async function StudentResultsPage({
   params: Promise<{ studentId: string }>;
 }) {
   const { studentId } = await params;
-  await requireTeacher();
+  const { materie } = await requireTeacherTrack();
 
   const student = await prisma.user.findUnique({ where: { id: studentId } });
   if (!student || student.role !== "STUDENT") {
@@ -21,18 +22,21 @@ export default async function StudentResultsPage({
 
   const attempts = await prisma.attempt.findMany({
     // Tutte le prove dello studente, non solo quelle dei test creati da chi
-    // guarda: vedi la nota in results/test/[testId]/page.tsx.
-    where: { studentId, status: "SUBMITTED" },
+    // guarda: vedi la nota in results/test/[testId]/page.tsx. Restano fuori
+    // quelle di materie che non insegna (src/lib/materie-docente.ts).
+    where: { studentId, status: "SUBMITTED", test: soloMieMaterie(materie) },
     orderBy: { submittedAt: "desc" },
     include: { test: true },
   });
 
   // Riepilogo per materia dalle statistiche precalcolate alla consegna, invece di
   // riesaminare tutte le risposte di ogni tentativo.
-  const stats = await prisma.attemptSubjectStat.findMany({
-    where: { attemptId: { in: attempts.map((a) => a.id) } },
-    select: { subject: true, correct: true, total: true },
-  });
+  const stats = (
+    await prisma.attemptSubjectStat.findMany({
+      where: { attemptId: { in: attempts.map((a) => a.id) } },
+      select: { subject: true, correct: true, total: true },
+    })
+  ).filter((s) => insegna(materie, s.subject));
 
   const GENERATED_FOLDER_KEY = "__generated__";
 

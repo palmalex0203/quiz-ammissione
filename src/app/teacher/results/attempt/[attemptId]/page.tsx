@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
-import { requireTeacher } from "@/lib/permissions";
+import { requireTeacherTrack } from "@/lib/track-docente";
+import { puoVedereTest } from "@/lib/materie-docente";
 import { formatPoints, formatScore, trackOf } from "@/lib/tracks";
 import { CompletionReview } from "@/components/CompletionReview";
 import { rispostaData } from "@/lib/completion";
@@ -15,7 +16,7 @@ export default async function TeacherAttemptDetailPage({
   params: Promise<{ attemptId: string }>;
 }) {
   const { attemptId } = await params;
-  await requireTeacher();
+  const { materie } = await requireTeacherTrack();
 
   const attempt = await prisma.attempt.findUnique({
     where: { id: attemptId },
@@ -29,9 +30,12 @@ export default async function TeacherAttemptDetailPage({
     },
   });
 
-  // La correzione di un tentativo la vede qualunque insegnante: vedi la nota
-  // in results/test/[testId]/page.tsx.
+  // La correzione di un tentativo la vede qualunque insegnante, purché il test
+  // riguardi una materia sua: vedi la nota in results/test/[testId]/page.tsx.
   if (!attempt || attempt.status !== "SUBMITTED") {
+    notFound();
+  }
+  if (!(await puoVedereTest(attempt.testId, materie))) {
     notFound();
   }
 
