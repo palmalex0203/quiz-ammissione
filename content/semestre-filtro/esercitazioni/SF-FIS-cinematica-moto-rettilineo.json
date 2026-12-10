@@ -1,0 +1,207 @@
+[
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Due automobili partono contemporaneamente da due città distanti 180 km e si muovono una verso l'altra. La prima viaggia a 80 km/h, la seconda a 100 km/h. Dopo quanto tempo si incontrano (in ore)?",
+  "options": [
+   { "text": "1", "isCorrect": true },
+   { "text": "1 h", "isCorrect": true },
+   { "text": "1h", "isCorrect": true },
+   { "text": "1 ora", "isCorrect": true }
+  ],
+  "spiegazione": "Quando due corpi si avvicinano uno all'altro, la distanza fra loro si accorcia alla somma delle due velocità: 80 + 100 = 180 km/h. I 180 km si consumano quindi in 180 : 180 = 1 h.\n\nL'errore classico è dividere i 180 km per una sola delle due velocità, o per la loro media: la media (90 km/h) sarebbe la velocità giusta solo se si muovesse una macchina sola."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Le stesse due automobili (città distanti 180 km, la prima a 80 km/h e la seconda a 100 km/h, una verso l'altra): a quale distanza dalla prima città avviene l'incontro (in km)?",
+  "options": [
+   { "text": "80", "isCorrect": true },
+   { "text": "80 km", "isCorrect": true },
+   { "text": "80km", "isCorrect": true }
+  ],
+  "spiegazione": "Il tempo è noto dal punto precedente: 1 h. In quell'ora la prima automobile percorre s = v · t = 80 · 1 = 80 km, e l'incontro avviene lì.\n\nControllo che conviene sempre fare: la seconda ne percorre 100, e 80 + 100 = 180 km, cioè tutta la strada. Se i due pezzi non tornano alla distanza iniziale, il tempo trovato prima era sbagliato."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Un ciclista parte da una città e viaggia a velocità costante di 20 km/h. Dopo 30 minuti parte un secondo ciclista dalla stessa città, viaggiando a 30 km/h. Dopo quanto tempo (in ore) dalla partenza del secondo ciclista il primo viene raggiunto?",
+  "options": [
+   { "text": "1", "isCorrect": true },
+   { "text": "1 h", "isCorrect": true },
+   { "text": "1h", "isCorrect": true },
+   { "text": "1 ora", "isCorrect": true }
+  ],
+  "spiegazione": "Nella mezz'ora di vantaggio il primo ciclista ha percorso 20 · 0,5 = 10 km. Da quel momento i due vanno nello stesso verso, quindi il distacco si riduce alla differenza delle velocità: 30 − 20 = 10 km/h. I 10 km di vantaggio si recuperano in 10 : 10 = 1 h.\n\nQui le velocità si sottraggono, non si sommano: la somma vale per chi va incontro, la differenza per chi inségue."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "I due ciclisti di prima (il primo a 20 km/h, il secondo a 30 km/h partito mezz'ora dopo): a quale distanza dalla città avviene il sorpasso (in km)?",
+  "options": [
+   { "text": "30", "isCorrect": true },
+   { "text": "30 km", "isCorrect": true },
+   { "text": "30km", "isCorrect": true }
+  ],
+  "spiegazione": "Il secondo ciclista viaggia per 1 h a 30 km/h: 30 · 1 = 30 km.\n\nLo stesso risultato si ottiene seguendo il primo, che a quel punto pedala da 1,5 h: 20 · 1,5 = 30 km. Le due strade portano allo stesso numero perché nell'istante del sorpasso i due ciclisti sono nello stesso posto — ed è proprio questo il modo di verificare il risultato."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Un'automobile percorre 150 km in 2 ore e 30 minuti, mantenendo velocità costante. Calcola la velocità in m/s.",
+  "options": [
+   { "text": "16,7", "isCorrect": true },
+   { "text": "16,67", "isCorrect": true },
+   { "text": "16,66", "isCorrect": true },
+   { "text": "16,6", "isCorrect": true },
+   { "text": "16,7 m/s", "isCorrect": true },
+   { "text": "16,67 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "Prima la velocità nelle unità del problema: 150 km : 2,5 h = 60 km/h. Poi la conversione, dividendo per 3,6: 60 : 3,6 = 16,7 m/s.\n\nDue trappole. Le 2 ore e 30 minuti sono 2,5 h, non 2,30 h. E il fattore 3,6 non è arbitrario: 1 km/h = 1000 m / 3600 s, cioè 1/3,6 di m/s."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "La stessa automobile (150 km in 2 ore e 30 minuti): quanto tempo (in ore) impiegherebbe a percorrere 90 km alla stessa velocità?",
+  "options": [
+   { "text": "1,5", "isCorrect": true },
+   { "text": "1,5 h", "isCorrect": true },
+   { "text": "1,5h", "isCorrect": true },
+   { "text": "1,5 ore", "isCorrect": true },
+   { "text": "3/2", "isCorrect": true }
+  ],
+  "spiegazione": "La velocità è 60 km/h, quindi t = s : v = 90 : 60 = 1,5 h, cioè 1 h e 30 min.\n\nA velocità costante spazio e tempo sono proporzionali: 90 km sono i 3/5 di 150 km, e 1,5 h sono i 3/5 di 2,5 h. Chi preferisce la proporzione può risolvere così, senza passare dalla velocità."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Un corpo si muove lungo una retta. Al tempo t = 0 si trova nella posizione s₀ = 10 m e viaggia a velocità costante di 5 m/s. Scrivi la legge oraria (con s in metri e t in secondi).",
+  "options": [
+   { "text": "s=10+5t", "isCorrect": true },
+   { "text": "s = 10 + 5t", "isCorrect": true },
+   { "text": "s(t)=10+5t", "isCorrect": true },
+   { "text": "10+5t", "isCorrect": true },
+   { "text": "s=10+5*t", "isCorrect": true },
+   { "text": "s=10+5·t", "isCorrect": true },
+   { "text": "s=5t+10", "isCorrect": true },
+   { "text": "5t+10", "isCorrect": true }
+  ],
+  "spiegazione": "La legge oraria del moto rettilineo uniforme è s = s₀ + v·t: si parte da dove si era e si aggiunge quanto si è percorso. Con s₀ = 10 m e v = 5 m/s diventa s = 10 + 5t.\n\nI 10 m non sono spazio percorso, sono il punto di partenza: scrivere s = 5t vorrebbe dire che a t = 0 il corpo è nell'origine. E non c'è alcun t²: quello comparirebbe solo con un'accelerazione."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Lo stesso corpo (s₀ = 10 m, v = 5 m/s): in quale posizione si trova dopo 8 secondi (in metri)?",
+  "options": [
+   { "text": "50", "isCorrect": true },
+   { "text": "50 m", "isCorrect": true },
+   { "text": "50m", "isCorrect": true }
+  ],
+  "spiegazione": "Si sostituisce t = 8 s nella legge oraria: s = 10 + 5 · 8 = 10 + 40 = 50 m.\n\nI 40 m sono lo spazio percorso in quegli 8 secondi; la posizione è 50 m perché il corpo era già a 10 m dall'origine quando il cronometro è partito."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Lo stesso corpo (s₀ = 10 m, v = 5 m/s): dopo quanto tempo (in secondi) raggiunge la posizione s = 100 m?",
+  "options": [
+   { "text": "18", "isCorrect": true },
+   { "text": "18 s", "isCorrect": true },
+   { "text": "18s", "isCorrect": true }
+  ],
+  "spiegazione": "Si impone s = 100 nella legge oraria e si risolve: 100 = 10 + 5t, quindi 5t = 90 e t = 18 s.\n\nDividere direttamente 100 : 5 = 20 s è l'errore da evitare: darebbe il tempo per percorrere 100 m, mentre al corpo restano da fare solo i 90 m che lo separano dalla posizione 100."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Due pedoni partono contemporaneamente dai due estremi di una strada lunga 500 m e camminano uno verso l'altro. Le loro velocità sono rispettivamente 1,5 m/s e 2,5 m/s. Dopo quanto tempo si incontrano (in secondi)?",
+  "options": [
+   { "text": "125", "isCorrect": true },
+   { "text": "125 s", "isCorrect": true },
+   { "text": "125s", "isCorrect": true }
+  ],
+  "spiegazione": "Come per le due automobili, i due si avvicinano alla somma delle velocità: 1,5 + 2,5 = 4 m/s. I 500 m si annullano in 500 : 4 = 125 s.\n\nÈ lo stesso schema del primo esercizio con numeri diversi: riconoscerlo è più utile che rifare il ragionamento da zero."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "I due pedoni di prima (strada di 500 m, velocità 1,5 m/s e 2,5 m/s): quanto spazio percorre il primo pedone, quello più lento (in metri)?",
+  "options": [
+   { "text": "187,5", "isCorrect": true },
+   { "text": "187,5 m", "isCorrect": true },
+   { "text": "187,5m", "isCorrect": true }
+  ],
+  "spiegazione": "Con il tempo di incontro già trovato: s = v · t = 1,5 · 125 = 187,5 m.\n\nNon si divide la strada a metà: i due pedoni camminano per lo stesso tempo, non per lo stesso spazio, e chi è più lento arriva all'incontro avendo percorso meno strada."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "I due pedoni di prima (strada di 500 m, velocità 1,5 m/s e 2,5 m/s): quanto spazio percorre il secondo pedone, quello più veloce (in metri)?",
+  "options": [
+   { "text": "312,5", "isCorrect": true },
+   { "text": "312,5 m", "isCorrect": true },
+   { "text": "312,5m", "isCorrect": true }
+  ],
+  "spiegazione": "s = v · t = 2,5 · 125 = 312,5 m.\n\nLa verifica è immediata: 187,5 + 312,5 = 500 m, cioè tutta la strada. E il rapporto fra i due pezzi (312,5 : 187,5) è lo stesso delle velocità (2,5 : 1,5), perché il tempo è uguale per entrambi."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Un treno lungo 200 m viaggia a velocità costante di 20 m/s e attraversa un ponte lungo 300 m. Quanto tempo (in secondi) impiega ad attraversare completamente il ponte?",
+  "options": [
+   { "text": "25", "isCorrect": true },
+   { "text": "25 s", "isCorrect": true },
+   { "text": "25s", "isCorrect": true }
+  ],
+  "spiegazione": "«Attraversare completamente» vuol dire dal momento in cui il muso entra sul ponte a quello in cui la coda ne esce. In quell'intervallo il treno avanza per la lunghezza del ponte più la propria: 300 + 200 = 500 m, percorsi in 500 : 20 = 25 s.\n\nDividere solo 300 : 20 = 15 s è l'errore più comune: sono i secondi dopo i quali è il muso ad aver finito il ponte, con tutto il resto del treno ancora sopra."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Lo stesso treno (lungo 200 m, a 20 m/s, su un ponte lungo 300 m): quanti metri percorre da quando entra a quando esce completamente dal ponte?",
+  "options": [
+   { "text": "500", "isCorrect": true },
+   { "text": "500 m", "isCorrect": true },
+   { "text": "500m", "isCorrect": true }
+  ],
+  "spiegazione": "300 m di ponte + 200 m di treno = 500 m. È lo spazio che nel punto precedente ha dato i 25 s.\n\nIl modo più sicuro di vederlo è seguire un punto solo del treno, per esempio il muso: deve arrivare 200 m oltre la fine del ponte perché la coda sia fuori."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Un atleta corre a velocità costante di 5 m/s. Quanti metri percorre in 4 minuti?",
+  "options": [
+   { "text": "1200", "isCorrect": true },
+   { "text": "1200 m", "isCorrect": true },
+   { "text": "1200m", "isCorrect": true },
+   { "text": "1,2 km", "isCorrect": true }
+  ],
+  "spiegazione": "I minuti vanno portati in secondi, perché la velocità è in metri al secondo: 4 min = 240 s. Quindi s = 5 · 240 = 1200 m, cioè 1,2 km.\n\nMoltiplicare 5 · 4 = 20 è l'errore da evitare: mescolare metri al secondo con minuti dà un numero senza significato. Il controllo delle unità, qui, vale più del calcolo."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "COMPLETAMENTO",
+  "text": "Due auto viaggiano sulla stessa strada rettilinea. L'auto A va a 90 km/h, l'auto B va in senso opposto a 72 km/h. Qual è la velocità di A vista da B, in m/s?",
+  "options": [
+   { "text": "45", "isCorrect": true },
+   { "text": "45 m/s", "isCorrect": true },
+   { "text": "45m/s", "isCorrect": true }
+  ],
+  "spiegazione": "Per chi sta su B, A si avvicina alla somma delle due velocità, perché i versi sono opposti: 90 + 72 = 162 km/h. In metri al secondo: 162 : 3,6 = 45 m/s.\n\nSe le due auto andassero nello stesso verso le velocità si sottrarrebbero (90 − 72 = 18 km/h, cioè 5 m/s): è la stessa differenza fra i due ciclisti e le due automobili degli esercizi precedenti."
+ }
+]
