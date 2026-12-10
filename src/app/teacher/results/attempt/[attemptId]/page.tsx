@@ -15,7 +15,7 @@ export default async function TeacherAttemptDetailPage({
   params: Promise<{ attemptId: string }>;
 }) {
   const { attemptId } = await params;
-  const session = await requireTeacher();
+  await requireTeacher();
 
   const attempt = await prisma.attempt.findUnique({
     where: { id: attemptId },
@@ -29,7 +29,9 @@ export default async function TeacherAttemptDetailPage({
     },
   });
 
-  if (!attempt || attempt.test.createdById !== session.user.id || attempt.status !== "SUBMITTED") {
+  // La correzione di un tentativo la vede qualunque insegnante: vedi la nota
+  // in results/test/[testId]/page.tsx.
+  if (!attempt || attempt.status !== "SUBMITTED") {
     notFound();
   }
 

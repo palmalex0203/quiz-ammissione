@@ -12,7 +12,7 @@ export default async function StudentResultsPage({
   params: Promise<{ studentId: string }>;
 }) {
   const { studentId } = await params;
-  const session = await requireTeacher();
+  await requireTeacher();
 
   const student = await prisma.user.findUnique({ where: { id: studentId } });
   if (!student || student.role !== "STUDENT") {
@@ -20,7 +20,9 @@ export default async function StudentResultsPage({
   }
 
   const attempts = await prisma.attempt.findMany({
-    where: { studentId, status: "SUBMITTED", test: { createdById: session.user.id } },
+    // Tutte le prove dello studente, non solo quelle dei test creati da chi
+    // guarda: vedi la nota in results/test/[testId]/page.tsx.
+    where: { studentId, status: "SUBMITTED" },
     orderBy: { submittedAt: "desc" },
     include: { test: true },
   });
