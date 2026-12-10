@@ -1,0 +1,727 @@
+[
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "La metà di 10⁶ è:",
+  "options": [
+   {
+    "text": "10³",
+    "isCorrect": false
+   },
+   {
+    "text": "5·10⁶",
+    "isCorrect": false
+   },
+   {
+    "text": "5·10⁵",
+    "isCorrect": true
+   },
+   {
+    "text": "0,2·10⁶",
+    "isCorrect": false
+   },
+   {
+    "text": "5⁶",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "10⁶ è un milione; la sua metà è 500 000, cioè 5·10⁵.\n\nDividere per due agisce sul coefficiente, non sull'esponente: 10³ sarebbe un milione diviso mille, e 5·10⁶ è cinque volte il numero di partenza, non la sua metà."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nell'espressione a = bˣ, la quantità x può essere definita:",
+  "options": [
+   {
+    "text": "il logaritmo naturale di a",
+    "isCorrect": false
+   },
+   {
+    "text": "il logaritmo di a in base b",
+    "isCorrect": true
+   },
+   {
+    "text": "la potenza di x",
+    "isCorrect": false
+   },
+   {
+    "text": "l'esponente di a",
+    "isCorrect": false
+   },
+   {
+    "text": "il logaritmo di b in base a",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il logaritmo è l'operazione inversa dell'elevamento a potenza: se a = bˣ, allora x = log_b(a), cioè l'esponente da dare alla base b per ottenere a.\n\nIl logaritmo naturale avrebbe base e, non b; e scambiare a con b inverte la relazione. Nota anche che x è l'esponente di b, non di a."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quanto vale log₃27 + log₂8?",
+  "options": [
+   {
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "text": "log₃(27 · 8)",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "log₃27 = 3, perché 3³ = 27. log₂8 = 3, perché 2³ = 8. La somma è 6.\n\nLa regola log x + log y = log(xy) vale solo fra logaritmi della **stessa** base: qui le basi sono diverse, quindi l'ultima risposta non si applica."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "L'espressione 3³ · 3² è uguale a:",
+  "options": [
+   {
+    "text": "27",
+    "isCorrect": false
+   },
+   {
+    "text": "81",
+    "isCorrect": false
+   },
+   {
+    "text": "3⁶",
+    "isCorrect": false
+   },
+   {
+    "text": "3⁹",
+    "isCorrect": false
+   },
+   {
+    "text": "243",
+    "isCorrect": true
+   }
+  ],
+  "spiegazione": "Moltiplicando potenze di ugual base gli esponenti si **sommano**: 3³ · 3² = 3⁵ = 243.\n\n3⁶ verrebbe moltiplicando gli esponenti (è l'errore classico), 3⁹ elevandone uno all'altro; 27 è solo 3³ e 81 è 3⁴."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Dato un angolo α, sen²α + cos²α è uguale a:",
+  "options": [
+   {
+    "text": "dipende da α",
+    "isCorrect": false
+   },
+   {
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "text": "−1",
+    "isCorrect": false
+   },
+   {
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "text": "360",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "È l'identità fondamentale della trigonometria: sen²α + cos²α = 1 per **qualunque** angolo. Discende dal teorema di Pitagora applicato al triangolo rettangolo con ipotenusa 1.\n\nProprio perché vale sempre, la risposta «dipende da α» è quella da scartare per prima."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Dividendo 50 grammi in un milione di parti si ottiene:",
+  "options": [
+   {
+    "text": "0,05 mg",
+    "isCorrect": true
+   },
+   {
+    "text": "0,5 mg",
+    "isCorrect": false
+   },
+   {
+    "text": "5 mg",
+    "isCorrect": false
+   },
+   {
+    "text": "0,005 mg",
+    "isCorrect": false
+   },
+   {
+    "text": "50 mg",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "50 g sono 50 000 mg. Dividendo per 10⁶: 50 000 / 1 000 000 = 0,05 mg.\n\nConviene passare prima all'unità della risposta — i milligrammi — e dividere dopo: convertire alla fine è il punto in cui si sbaglia di un fattore mille."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Mille micrometri corrispondono a:",
+  "options": [
+   {
+    "text": "10⁻³ m",
+    "isCorrect": true
+   },
+   {
+    "text": "10⁻⁶ m",
+    "isCorrect": false
+   },
+   {
+    "text": "10⁻² m",
+    "isCorrect": false
+   },
+   {
+    "text": "10⁻⁴ m",
+    "isCorrect": false
+   },
+   {
+    "text": "10⁻⁵ m",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Un micrometro è 10⁻⁶ m. Mille micrometri sono 10³ · 10⁻⁶ = 10⁻³ m, cioè un millimetro.\n\nMoltiplicando potenze di dieci gli esponenti si sommano: +3 e −6 danno −3."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Il prodotto scalare tra due vettori perpendicolari tra di loro è:",
+  "options": [
+   {
+    "text": "sempre diretto perpendicolarmente ad entrambi",
+    "isCorrect": false
+   },
+   {
+    "text": "massimo quando i vettori sono concordi",
+    "isCorrect": false
+   },
+   {
+    "text": "massimo quando i vettori sono di verso opposto",
+    "isCorrect": false
+   },
+   {
+    "text": "sempre nullo",
+    "isCorrect": true
+   },
+   {
+    "text": "al massimo vale 1",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il prodotto scalare vale |a||b| cos θ, e cos 90° = 0: fra vettori perpendicolari è sempre zero.\n\nAttenzione alla prima risposta: «diretto perpendicolarmente» descrive il prodotto **vettoriale**, che dà un vettore. Il prodotto scalare dà un numero — lo dice il nome."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "L'angolo formato tra due vettori è pari a π/12 radianti. A quanto equivale lo stesso angolo in gradi?",
+  "options": [
+   {
+    "text": "30°",
+    "isCorrect": false
+   },
+   {
+    "text": "20°",
+    "isCorrect": false
+   },
+   {
+    "text": "15°",
+    "isCorrect": true
+   },
+   {
+    "text": "40°",
+    "isCorrect": false
+   },
+   {
+    "text": "60°",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "π radianti valgono 180°, quindi π/12 = 180°/12 = 15°.\n\nLa conversione si fa sempre così: si sostituisce π con 180° e si svolge il conto. π/6 = 30°, π/4 = 45°, π/3 = 60°, π/2 = 90°."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori hanno modulo rispettivamente di 5 metri e 6 metri. Se formano tra loro un angolo di 60 gradi, quanto vale il loro prodotto scalare?",
+  "options": [
+   {
+    "text": "30",
+    "isCorrect": false
+   },
+   {
+    "text": "20",
+    "isCorrect": false
+   },
+   {
+    "text": "15",
+    "isCorrect": true
+   },
+   {
+    "text": "40",
+    "isCorrect": false
+   },
+   {
+    "text": "60",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "a · b = |a||b| cos θ = 5 · 6 · cos 60° = 30 · 0,5 = 15.\n\nIl 30 è il prodotto dei moduli, cioè il valore che si otterrebbe con i vettori concordi (θ = 0°): è la risposta di chi dimentica il coseno."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Dati tre vettori A, B e C le cui componenti sono rispettivamente (2,1), (1,−2) e (3,−1), quale tra queste affermazioni NON è corretta:",
+  "options": [
+   {
+    "text": "Il risultato del prodotto scalare A·B è 0",
+    "isCorrect": false
+   },
+   {
+    "text": "Il prodotto scalare A·C è uguale al prodotto scalare B·C",
+    "isCorrect": false
+   },
+   {
+    "text": "I vettori A e B sono perpendicolari tra di loro",
+    "isCorrect": false
+   },
+   {
+    "text": "I vettori A e B formano tra loro un angolo di π/2",
+    "isCorrect": false
+   },
+   {
+    "text": "Il prodotto scalare A·C è maggiore del prodotto scalare B·C",
+    "isCorrect": true
+   }
+  ],
+  "spiegazione": "Per componenti il prodotto scalare è aₓbₓ + a_yb_y.\n\nA·B = 2·1 + 1·(−2) = 0, quindi A e B sono perpendicolari e formano un angolo di π/2: le prime tre e la quarta affermazione sono vere.\n\nA·C = 2·3 + 1·(−1) = 5 e B·C = 1·3 + (−2)·(−1) = 5: sono **uguali**, non uno maggiore dell'altro. L'ultima è quindi quella sbagliata, ed è la risposta richiesta."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori si dicono opposti quando:",
+  "options": [
+   {
+    "text": "hanno stesso modulo, direzione e verso",
+    "isCorrect": false
+   },
+   {
+    "text": "hanno stesso modulo, ma direzione e verso diversi",
+    "isCorrect": false
+   },
+   {
+    "text": "hanno stessa direzione e verso, ma modulo diverso",
+    "isCorrect": false
+   },
+   {
+    "text": "hanno stessa direzione e verso, ma modulo l'uno opposto dell'altro",
+    "isCorrect": false
+   },
+   {
+    "text": "nessuno dei casi precedenti",
+    "isCorrect": true
+   }
+  ],
+  "spiegazione": "Due vettori opposti hanno **stesso modulo**, **stessa direzione** — cioè stanno sulla stessa retta — e **verso contrario**. Nessuna delle quattro alternative lo dice: la seconda cambia anche la direzione, la terza e la quarta tengono lo stesso verso, e «modulo opposto» non vuol dire niente, perché un modulo è una lunghezza e non può essere negativo. La risposta giusta è quindi «nessuno dei casi precedenti».\n\nAttenzione alle due parole che in fisica non sono sinonimi: la **direzione** è la retta su cui il vettore giace, il **verso** è da che parte punta. L'opposto di un vettore sta sulla sua stessa retta e punta dall'altra parte."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nel prodotto scalare di due vettori paralleli tra loro, quale tra le seguenti affermazioni è SBAGLIATA:",
+  "options": [
+   {
+    "text": "Il risultato è il massimo possibile rispetto a qualunque altro angolo",
+    "isCorrect": false
+   },
+   {
+    "text": "Se fossero antiparalleli darebbe come risultato l'esatto opposto",
+    "isCorrect": false
+   },
+   {
+    "text": "Ha come risultato un vettore perpendicolare ad entrambi",
+    "isCorrect": true
+   },
+   {
+    "text": "Se fossero entrambi di modulo 5, varrebbe 25",
+    "isCorrect": false
+   },
+   {
+    "text": "L'angolo che formano è pari a zero o a 2π",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il prodotto scalare dà un **numero**, mai un vettore: la terza affermazione descrive il prodotto vettoriale, ed è quella sbagliata.\n\nLe altre sono tutte vere: con θ = 0 il coseno vale 1 e il prodotto è massimo; con vettori antiparalleli (θ = 180°) il coseno vale −1 e il risultato cambia segno; e 5 · 5 · 1 = 25."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori a e b hanno modulo rispettivamente 3 e 4 e sono perpendicolari tra loro. Quanto vale il modulo del vettore somma?",
+  "options": [
+   {
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "text": "√7",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Con vettori perpendicolari il modulo della somma si trova con Pitagora: √(3² + 4²) = √25 = 5.\n\nIl 7 sarebbe la somma dei moduli, cioè il massimo possibile, che si ottiene solo con vettori concordi; l'1 è il minimo, con vettori opposti. Il modulo della somma sta sempre fra questi due."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori hanno lo stesso modulo (5) e la stessa direzione, ma verso opposto. Il modulo della loro somma è:",
+  "options": [
+   {
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "text": "0",
+    "isCorrect": true
+   },
+   {
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Sono vettori opposti: si annullano, e la somma è il vettore nullo. |5 − 5| = 0.\n\nIl 10 sarebbe la somma se fossero concordi; il 25 è il prodotto dei moduli e non c'entra con una somma."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori di modulo rispettivamente 6 e 8 formano un angolo di 180°. Il modulo della loro somma è:",
+  "options": [
+   {
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "text": "48",
+    "isCorrect": false
+   },
+   {
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "A 180° i vettori sono opposti e si sottraggono: |8 − 6| = 2.\n\nIl 14 è la somma dei moduli, cioè il caso a 0°; il 10 sarebbe Pitagora, cioè il caso a 90°; lo 0 varrebbe solo se i moduli fossero uguali."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori a e b hanno moduli rispettivamente 4 e 6 e formano un angolo di 30°. Il modulo del prodotto vettoriale è:",
+  "options": [
+   {
+    "text": "24",
+    "isCorrect": false
+   },
+   {
+    "text": "12",
+    "isCorrect": true
+   },
+   {
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "text": "48",
+    "isCorrect": false
+   },
+   {
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "|a × b| = |a||b| sen θ = 4 · 6 · sen 30° = 24 · 0,5 = 12.\n\nIl 24 è il prodotto dei moduli, cioè il valore massimo, che si ottiene a 90°. Attenzione a non usare il coseno: nel prodotto vettoriale c'è il **seno**."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Il prodotto vettoriale tra due vettori paralleli è:",
+  "options": [
+   {
+    "text": "sempre uguale a 1",
+    "isCorrect": false
+   },
+   {
+    "text": "uguale al prodotto dei loro moduli",
+    "isCorrect": false
+   },
+   {
+    "text": "nullo",
+    "isCorrect": true
+   },
+   {
+    "text": "un vettore di modulo massimo",
+    "isCorrect": false
+   },
+   {
+    "text": "definito solo se i vettori hanno lo stesso verso",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il modulo vale |a||b| sen θ, e il seno di 0° (o di 180°) è zero: fra vettori paralleli il prodotto vettoriale è nullo.\n\nÈ l'opposto del prodotto scalare, che fra paralleli è massimo. Dove uno è massimo, l'altro è nullo."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori a e b sono perpendicolari. Se |a| = 3 e |b| = 7, il modulo di a × b è:",
+  "options": [
+   {
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "text": "21",
+    "isCorrect": true
+   },
+   {
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "text": "49",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "A 90° il seno vale 1, quindi il modulo è semplicemente il prodotto dei moduli: 3 · 7 = 21.\n\nLo 0 sarebbe il risultato del prodotto **scalare** fra gli stessi due vettori: i due prodotti si comportano in modo opposto."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Il modulo del prodotto vettoriale tra due vettori è massimo quando l'angolo compreso tra essi è:",
+  "options": [
+   {
+    "text": "0°",
+    "isCorrect": false
+   },
+   {
+    "text": "30°",
+    "isCorrect": false
+   },
+   {
+    "text": "45°",
+    "isCorrect": false
+   },
+   {
+    "text": "90°",
+    "isCorrect": true
+   },
+   {
+    "text": "180°",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il modulo è |a||b| sen θ, e il seno è massimo a 90°, dove vale 1.\n\nA 0° e a 180° il seno è zero e il prodotto vettoriale si annulla: sono proprio i casi in cui il prodotto scalare è invece massimo in valore assoluto."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due vettori a e b giacciono sul piano del foglio. Il vettore a è diretto verso destra e b verso l'alto. Il prodotto a × b è diretto:",
+  "options": [
+   {
+    "text": "verso destra",
+    "isCorrect": false
+   },
+   {
+    "text": "verso sinistra",
+    "isCorrect": false
+   },
+   {
+    "text": "entrante nel foglio",
+    "isCorrect": false
+   },
+   {
+    "text": "uscente dal foglio",
+    "isCorrect": true
+   },
+   {
+    "text": "verso l'alto",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il prodotto vettoriale è perpendicolare al piano dei due vettori, quindi non può stare sul foglio: restano solo entrante o uscente.\n\nIl verso si trova con la regola della vite destrorsa: ruotando a (destra) verso b (alto), la vite avanza verso chi guarda. Il risultato è **uscente** dal foglio."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Se a × b = c, quale delle seguenti affermazioni è corretta?",
+  "options": [
+   {
+    "text": "b × a = c",
+    "isCorrect": false
+   },
+   {
+    "text": "b × a = −c",
+    "isCorrect": true
+   },
+   {
+    "text": "a × b = −c",
+    "isCorrect": false
+   },
+   {
+    "text": "a + b = c",
+    "isCorrect": false
+   },
+   {
+    "text": "il prodotto vettoriale è sempre positivo",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "Il prodotto vettoriale è **anticommutativo**: scambiando l'ordine dei fattori il risultato cambia verso, b × a = −(a × b) = −c.\n\nÈ una differenza importante rispetto al prodotto scalare, che invece è commutativo: a · b = b · a. E un vettore non è «positivo» o «negativo»: ha un verso."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "La velocità di 72 km/h corrisponde a:",
+  "options": [
+   {
+    "text": "10 m/s",
+    "isCorrect": false
+   },
+   {
+    "text": "15 m/s",
+    "isCorrect": false
+   },
+   {
+    "text": "20 m/s",
+    "isCorrect": true
+   },
+   {
+    "text": "25 m/s",
+    "isCorrect": false
+   },
+   {
+    "text": "72 m/s",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "72 · 1000 m diviso 3600 s = 72 000 / 3 600 = 20 m/s. In pratica si divide per 3,6.\n\nConviene saperla fare a mente: ricorre in quasi tutti i problemi di cinematica, e sbagliare la conversione significa sbagliare il problema pur avendolo capito."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "A quanti metri quadrati corrispondono 250 cm²?",
+  "options": [
+   {
+    "text": "2,5 m²",
+    "isCorrect": false
+   },
+   {
+    "text": "0,25 m²",
+    "isCorrect": false
+   },
+   {
+    "text": "0,025 m²",
+    "isCorrect": true
+   },
+   {
+    "text": "0,0025 m²",
+    "isCorrect": false
+   },
+   {
+    "text": "25 000 m²",
+    "isCorrect": false
+   }
+  ],
+  "spiegazione": "1 cm = 10⁻² m, quindi 1 cm² = 10⁻⁴ m². Allora 250 cm² = 250 · 10⁻⁴ = 0,025 m².\n\nÈ l'errore di conversione più frequente in assoluto: per le aree il fattore va **al quadrato**, non lineare. Chi usa 10⁻² invece di 10⁻⁴ ottiene 2,5 m², che è la prima risposta."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un volume di 3,5 litri equivale a:",
+  "options": [
+   {
+    "text": "350 cm³",
+    "isCorrect": false
+   },
+   {
+    "text": "3500 cm³",
+    "isCorrect": false
+   },
+   {
+    "text": "35 cm³",
+    "isCorrect": false
+   },
+   {
+    "text": "0,0035 m³",
+    "isCorrect": false
+   },
+   {
+    "text": "3500 cm³ e 0,0035 m³ sono entrambe corrette",
+    "isCorrect": true
+   }
+  ],
+  "spiegazione": "Un litro è 1 dm³, cioè 1000 cm³: 3,5 litri sono 3500 cm³. E poiché 1 m³ = 1000 litri, 3,5 litri sono anche 0,0035 m³.\n\nLe due scritture dicono la stessa cosa in unità diverse, quindi sono vere entrambe: la risposta è l'ultima. Una domanda così punisce chi si ferma alla prima risposta che sembra giusta."
+ }
+]
