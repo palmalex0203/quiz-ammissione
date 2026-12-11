@@ -1,0 +1,541 @@
+[
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Qual è la funzione principale dell'ATP nella cellula?",
+  "options": [
+   { "text": "Immagazzinare energia a lungo termine in grandi riserve", "isCorrect": false },
+   { "text": "Trasportare gli elettroni dalla glicolisi alla catena respiratoria", "isCorrect": false },
+   { "text": "Trasferire energia accoppiando reazioni esergoniche a reazioni endergoniche", "isCorrect": true },
+   { "text": "Catalizzare le reazioni del metabolismo", "isCorrect": false },
+   { "text": "Fornire potere riducente alle reazioni di sintesi", "isCorrect": false }
+  ],
+  "spiegazione": "L'ATP cede un gruppo fosfato a un substrato o a una proteina: la fosforilazione rende possibile una reazione che da sola non procederebbe (ΔG > 0), perché la somma dei ΔG diventa negativa.\n\nLe riserve a lungo termine sono lipidi e glicogeno: di ATP la cellula ne contiene pochi grammi, che rigenera di continuo. Il trasporto di elettroni è compito di NADH e FADH₂, la catalisi degli enzimi, il potere riducente del NADPH.\n\n**Da ricordare:** l'ATP è una valuta energetica, non una riserva: si spende e si rigenera."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una reazione con ΔG < 0 (a temperatura e pressione costanti) è:",
+  "options": [
+   { "text": "esergonica: spontanea, ma non necessariamente rapida", "isCorrect": true },
+   { "text": "endergonica: richiede un apporto di energia", "isCorrect": false },
+   { "text": "sempre rapida, perché termodinamicamente favorita", "isCorrect": false },
+   { "text": "possibile solo se catalizzata da un enzima", "isCorrect": false },
+   { "text": "all'equilibrio, perché non c'è variazione di energia libera", "isCorrect": false }
+  ],
+  "spiegazione": "Un ΔG negativo dice che la reazione libera energia utilizzabile ed è favorita in quel verso. Il segno di ΔG risponde a «se e in che direzione», non a «quanto in fretta»: la velocità dipende dall'energia di attivazione e dagli enzimi.\n\nTermodinamica e cinetica sono indipendenti: la combustione del glucosio in aria è favorita, ma senza innesco non parte. L'enzima accelera la reazione, non ne cambia il ΔG. All'equilibrio il ΔG è zero, non negativo.\n\n**Da ricordare:** il ΔG dice se la reazione è favorita, non quanto è veloce."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nell'ossidazione di una molecola organica, per esempio del lattato a piruvato:",
+  "options": [
+   { "text": "la molecola acquista elettroni e si trasforma in una forma più ridotta", "isCorrect": false },
+   { "text": "la molecola si ossida soltanto quando si lega direttamente all'ossigeno", "isCorrect": false },
+   { "text": "si forma sempre NADPH come unico accettore di elettroni", "isCorrect": false },
+   { "text": "l'energia chimica della molecola aumenta perché si accumulano elettroni", "isCorrect": false },
+   { "text": "la molecola perde elettroni (o atomi di idrogeno) e un altro composto si riduce", "isCorrect": true }
+  ],
+  "spiegazione": "Ossidazione e riduzione sono simultanee: se una molecola perde elettroni (o idrogeno), un'altra li acquista. Qui il lattato perde idrogeno e il NAD⁺ si riduce a NADH, e l'energia che era nel lattato passa al coenzima ridotto.\n\nTre errori da evitare: ossidarsi non vuol dire legare ossigeno (la deidrogenazione avviene senza ossigeno); nel catabolismo il coenzima che si riduce è il NAD⁺, non il NADPH, che è quello delle sintesi; e la molecola ossidata ha **meno** energia chimica di prima, non più.\n\n**Da ricordare:** ossidazione = perdita di e⁻ (o di H); riduzione = acquisto. Sempre in coppia."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quale coenzima fornisce potere riducente alle reazioni di sintesi, per esempio al ciclo di Calvin?",
+  "options": [
+   { "text": "NADH", "isCorrect": false },
+   { "text": "FADH₂", "isCorrect": false },
+   { "text": "ATP", "isCorrect": false },
+   { "text": "NADPH", "isCorrect": true },
+   { "text": "FAD", "isCorrect": false }
+  ],
+  "spiegazione": "Il NADPH è il coenzima del potere riducente per l'anabolismo: lo produce la fase luminosa (e, in molte cellule, la via dei pentosi fosfati) e lo consumano le sintesi riduttive, come la riduzione del 3-fosfoglicerato a G3P.\n\nIl NADH viene dal catabolismo e va alla catena respiratoria; il FADH₂ è legato a enzimi come la succinato deidrogenasi e cede elettroni al complesso II; l'ATP porta energia col suo fosfato, non elettroni; il FAD è la forma **ossidata**, quindi accettore e non donatore.\n\n**Da ricordare:** NADH → catena (energia); NADPH → sintesi (potere riducente)."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Qual è il guadagno netto di ATP della glicolisi per ogni molecola di glucosio?",
+  "options": [
+   { "text": "1", "isCorrect": false },
+   { "text": "2", "isCorrect": true },
+   { "text": "3", "isCorrect": false },
+   { "text": "4", "isCorrect": false },
+   { "text": "36", "isCorrect": false }
+  ],
+  "spiegazione": "Nella fase di investimento si spendono 2 ATP; nella fase di recupero, per le due molecole di trioso fosfato, se ne formano 4 con due fosforilazioni a livello del substrato. 4 − 2 = 2 ATP netti per molecola di glucosio.\n\nL'1 è il guadagno per **un solo** trioso fosfato, cioè metà bilancio; il 4 è il valore lordo, da cui vanno sottratti i 2 investiti; il 36 era il valore tradizionale della respirazione completa, non della sola glicolisi (e oggi si indica 30–32).\n\n**Da ricordare:** glicolisi: 4 ATP lordi − 2 spesi = 2 netti per glucosio."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Qual è lo scopo della fermentazione lattica?",
+  "options": [
+   { "text": "Rigenerare NAD⁺ perché la glicolisi possa continuare", "isCorrect": true },
+   { "text": "Produrre altro ATP oltre ai 2 netti della glicolisi", "isCorrect": false },
+   { "text": "Produrre CO₂ da eliminare", "isCorrect": false },
+   { "text": "Consumare ossigeno per riossidare il NADH", "isCorrect": false },
+   { "text": "Trasformare il lattato in glucosio", "isCorrect": false }
+  ],
+  "spiegazione": "La sesta reazione della glicolisi consuma NAD⁺. Senza ossigeno (o senza mitocondri) il NADH non può cedere gli elettroni alla catena: li accetta il piruvato, che diventa lattato, e il NAD⁺ rigenerato permette alla glicolisi di proseguire.\n\nLa fermentazione non aggiunge ATP: la resa resta di 2 netti per glucosio, tutti dalla glicolisi. Non libera CO₂ (il piruvato a 3 C diventa lattato a 3 C: la CO₂ è della fermentazione alcolica dei lieviti) e non consuma ossigeno. Riportare il lattato a glucosio è un altro processo, nel fegato, e costa ATP.\n\n**Da ricordare:** fermentare serve a rigenerare NAD⁺, non a guadagnare ATP."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quali prodotti si formano dal piruvato nella reazione catalizzata dal complesso della piruvato deidrogenasi (PDH)?",
+  "options": [
+   { "text": "Acetil-CoA, FADH₂ e ATP", "isCorrect": false },
+   { "text": "Lattato e NAD⁺", "isCorrect": false },
+   { "text": "Citrato e GTP", "isCorrect": false },
+   { "text": "Acetil-CoA, NADH e CO₂", "isCorrect": true },
+   { "text": "Etanolo e CO₂", "isCorrect": false }
+  ],
+  "spiegazione": "La PDH decarbossila il piruvato (libera una CO₂), ossida il frammento a 2 C riducendo NAD⁺ a NADH e lega il gruppo acetile al coenzima A. Per ogni piruvato: 1 acetil-CoA, 1 NADH, 1 CO₂; la reazione è irreversibile.\n\nIl FAD c'è, legato all'enzima E3, ma l'accettore finale degli elettroni è il NAD⁺, e la PDH non forma ATP. Lattato ed etanolo sono prodotti delle fermentazioni, citrato e GTP del ciclo di Krebs, che viene dopo.\n\n**Da ricordare:** PDH: piruvato → acetil-CoA + NADH + CO₂, irreversibile, nella matrice."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Dove si trovano la catena respiratoria e l'ATP sintasi?",
+  "options": [
+   { "text": "Nella membrana mitocondriale esterna", "isCorrect": false },
+   { "text": "Nella matrice mitocondriale", "isCorrect": false },
+   { "text": "Nello spazio intermembrana", "isCorrect": false },
+   { "text": "Nel citosol", "isCorrect": false },
+   { "text": "Nella membrana mitocondriale interna", "isCorrect": true }
+  ],
+  "spiegazione": "I complessi I–IV, l'ubichinone, il citocromo c e l'ATP sintasi stanno nella membrana mitocondriale interna, ripiegata in creste: è lì che la membrana, poco permeabile ai protoni, permette di mantenere il gradiente.\n\nLa membrana esterna è permeabile grazie alle porine; la matrice contiene gli enzimi solubili di Krebs e la PDH (la testa F₁ dell'ATP sintasi sporge nella matrice, ma l'enzima è ancorato alla membrana interna); lo spazio intermembrana è dove i protoni si accumulano, non dove stanno i complessi; nel citosol avviene la glicolisi.\n\n**Da ricordare:** catena e ATP sintasi nella membrana interna; Krebs e PDH nella matrice."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "In quale dei seguenti processi l'ATP si forma per trasferimento diretto di un fosfato da un substrato ad alta energia all'ADP?",
+  "options": [
+   { "text": "Nel flusso di protoni attraverso F₀ dell'ATP sintasi mitocondriale", "isCorrect": false },
+   { "text": "Nella reazione della piruvato chinasi, nella glicolisi", "isCorrect": true },
+   { "text": "Nel trasferimento di elettroni al citocromo c ossidasi", "isCorrect": false },
+   { "text": "Nel flusso ciclico di elettroni attorno al fotosistema I", "isCorrect": false },
+   { "text": "Nell'ossidazione del NADH da parte del complesso I", "isCorrect": false }
+  ],
+  "spiegazione": "Nella fosforilazione a livello del substrato un enzima passa direttamente un fosfato da un composto ad alta energia — qui il fosfoenolpiruvato — all'ADP. Succede anche nella settima reazione della glicolisi e nel ciclo di Krebs (GTP).\n\nTutte le altre risposte descrivono la via del gradiente: l'ATP sintasi mitocondriale e quella del cloroplasto fanno fosforilazione ossidativa e fotofosforilazione, mentre complesso I e complesso IV pompano protoni e **contribuiscono** al gradiente senza formare ATP.\n\n**Da ricordare:** tre modi di fare ATP — a livello del substrato (diretto), ossidativa (gradiente + mitocondrio), fotofosforilazione (gradiente + luce)."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quale enzima è il principale punto di controllo della glicolisi?",
+  "options": [
+   { "text": "Aldolasi", "isCorrect": false },
+   { "text": "Fosfoglicerato chinasi", "isCorrect": false },
+   { "text": "Enolasi", "isCorrect": false },
+   { "text": "Fosfofruttochinasi-1", "isCorrect": true },
+   { "text": "Triosofosfato isomerasi", "isCorrect": false }
+  ],
+  "spiegazione": "La fosfofruttochinasi-1 catalizza una delle tre reazioni irreversibili (la terza) ed è il punto di controllo principale: la inibiscono ATP e citrato (cellula ricca di energia), la attivano AMP e fruttosio-2,6-bisfosfato (cellula in carenza).\n\nAldolasi, fosfoglicerato chinasi, enolasi e triosofosfato isomerasi catalizzano reazioni reversibili, vicine all'equilibrio: seguono le concentrazioni e non regolano il flusso.\n\n**Da ricordare:** il controllo sta dove la reazione è irreversibile — reazioni 1, 3 (PFK-1, la principale) e 10."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una cellula ha molto glucosio, ma tutto il suo NAD⁺ è stato convertito in NADH e non viene riossidato. Perché la glicolisi si arresta?",
+  "options": [
+   { "text": "Perché il glucosio non riesce più a entrare nella cellula", "isCorrect": false },
+   { "text": "Perché l'ATP accumulato inibisce a valle la piruvato chinasi bloccando il flusso", "isCorrect": false },
+   { "text": "Perché la reazione della gliceraldeide-3-fosfato deidrogenasi richiede NAD⁺ come accettore di elettroni", "isCorrect": true },
+   { "text": "Perché mancano gli enzimi che trasformano il fosfoenolpiruvato in piruvato", "isCorrect": false },
+   { "text": "Perché si esaurisce il fosfato inorganico necessario alle reazioni di fosforilazione", "isCorrect": false }
+  ],
+  "spiegazione": "La sesta reazione ossida la gliceraldeide-3-fosfato e riduce NAD⁺ a NADH. Se il NAD⁺ non viene rigenerato — dalla catena respiratoria o da una fermentazione — quella reazione si ferma, e con lei tutta la via, anche con glucosio in abbondanza.\n\nIl glucosio per ipotesi c'è, e il suo ingresso non dipende dal NAD⁺; l'ATP qui non si accumula, perché la via si blocca **a monte** della sua produzione; gli enzimi sono tutti presenti. Il fattore limitante è un coenzima.\n\n**Da ricordare:** il NAD⁺ è limitante: senza riossidare il NADH la glicolisi si ferma."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un difetto ereditario della piruvato chinasi nel globulo rosso provoca con maggiore probabilità:",
+  "options": [
+   { "text": "acidosi lattica da carenza di tiamina", "isCorrect": false },
+   { "text": "blocco del complesso IV della catena respiratoria", "isCorrect": false },
+   { "text": "ipertermia da disaccoppiamento della fosforilazione ossidativa", "isCorrect": false },
+   { "text": "aumento della produzione di ATP mitocondriale", "isCorrect": false },
+   { "text": "anemia emolitica cronica per scarsità di ATP", "isCorrect": true }
+  ],
+  "spiegazione": "Il globulo rosso maturo non ha mitocondri: tutto il suo ATP viene dalla glicolisi. Se la piruvato chinasi (reazione 10) è difettosa l'ATP scende, le pompe ioniche e la membrana si deteriorano e le cellule vengono distrutte precocemente — emolisi.\n\nTutte le altre risposte chiamano in causa il mitocondrio, che nell'eritrocita non c'è: la PDH e la carenza di tiamina, il complesso IV, il disaccoppiamento della membrana interna, la produzione mitocondriale di ATP.\n\n**Da ricordare:** eritrocita = solo glicolisi, quindi un difetto glicolitico diventa un difetto di ATP."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quale composto a 4 atomi di carbonio si combina con l'acetil-CoA nella prima reazione del ciclo di Krebs e viene rigenerato alla fine di ogni giro?",
+  "options": [
+   { "text": "Succinato", "isCorrect": false },
+   { "text": "Citrato", "isCorrect": false },
+   { "text": "Ossalacetato", "isCorrect": true },
+   { "text": "α-Chetoglutarato", "isCorrect": false },
+   { "text": "Piruvato", "isCorrect": false }
+  ],
+  "spiegazione": "La citrato sintasi condensa l'acetil-CoA (2 C) con l'ossalacetato (4 C) dando citrato (6 C). L'ultima reazione, della malato deidrogenasi, rigenera l'ossalacetato: per questo la via è un ciclo e i suoi intermedi non si consumano.\n\nIl succinato ha 4 C ma sta a metà ciclo e viene ossidato a fumarato; il citrato (6 C) è il prodotto della condensazione, non il reagente; l'α-chetoglutarato (5 C) viene dopo; il piruvato (3 C) non è un intermedio del ciclo, è il precursore dell'acetil-CoA.\n\n**Da ricordare:** acetil-CoA (2C) + ossalacetato (4C) → citrato (6C), e l'ossalacetato torna."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un giro completo del ciclo di Krebs (una molecola di acetil-CoA) produce:",
+  "options": [
+   { "text": "1 NADH, 3 FADH₂, 1 GTP e 2 CO₂", "isCorrect": false },
+   { "text": "3 NADH, 1 FADH₂, 1 GTP e 2 CO₂", "isCorrect": true },
+   { "text": "3 NADH, 1 FADH₂, 1 GTP e 3 CO₂", "isCorrect": false },
+   { "text": "6 NADH, 2 FADH₂, 2 GTP e 4 CO₂", "isCorrect": false },
+   { "text": "2 NADH, 2 FADH₂, 2 GTP e 2 CO₂", "isCorrect": false }
+  ],
+  "spiegazione": "Tre deidrogenasi usano NAD⁺ (reazioni 3, 4 e 8), una usa FAD (la 6, succinato deidrogenasi), una sola reazione forma GTP (la 5) e due decarbossilazioni liberano CO₂ (le reazioni 3 e 4). Unità: per un giro, cioè per acetil-CoA.\n\nTre trappole: scambiare i coenzimi (NAD⁺ sono tre, FAD uno); contare 3 CO₂, perché la terza per piruvato la libera la PDH, che è fuori dal ciclo; dare i valori per glucosio (6-2-2-4), che sono di **due** giri.\n\n**Da ricordare:** per acetil-CoA 3-1-1-2; per glucosio raddoppia, 6-2-2-4."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quanti protoni vengono traslocati per coppia di elettroni dai complessi I, II, III e IV, rispettivamente?",
+  "options": [
+   { "text": "4, 0, 4, 2", "isCorrect": true },
+   { "text": "4, 4, 4, 2", "isCorrect": false },
+   { "text": "2, 0, 2, 4", "isCorrect": false },
+   { "text": "4, 2, 4, 0", "isCorrect": false },
+   { "text": "4, 0, 4, 4", "isCorrect": false }
+  ],
+  "spiegazione": "I complessi I, III e IV pompano protoni dalla matrice allo spazio intermembrana (4, 4 e 2 per coppia di elettroni); il complesso II — la succinato deidrogenasi — passa gli elettroni all'ubichinone senza pompare.\n\nAttribuire 4 protoni al complesso II è l'errore di chi lo tratta come il complesso I. E il complesso IV ne trasloca 2: gli altri 2 che si trovano scritti nei testi sono i protoni **consumati** dalla matrice per formare H₂O, che non attraversano la membrana.\n\n**Da ricordare:** 4 – 0 – 4 – 2. Il complesso II non pompa, e traslocati non è lo stesso che consumati per l'acqua."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un disaccoppiante (per esempio la proteina UCP1 del tessuto adiposo bruno) comporta:",
+  "options": [
+   { "text": "più ATP e meno calore", "isCorrect": false },
+   { "text": "blocco del consumo di O₂ perché la catena si ferma", "isCorrect": false },
+   { "text": "accumulo di NADH che non viene più riossidato", "isCorrect": false },
+   { "text": "minore sintesi di ATP, più calore e maggiore consumo di O₂", "isCorrect": true },
+   { "text": "aumento del gradiente protonico oltre il normale", "isCorrect": false }
+  ],
+  "spiegazione": "Un disaccoppiante rende la membrana permeabile ai protoni: il gradiente si dissipa senza passare dall'ATP sintasi. Venuto meno il «freno» del gradiente la catena lavora a pieno ritmo — più O₂ consumato — ma l'energia se ne va come calore e di ATP se ne forma meno.\n\nFermare il consumo di O₂ è invece l'effetto di un **inibitore**, come il cianuro; il NADH qui viene riossidato ancora più in fretta; il gradiente diminuisce, non aumenta.\n\n**Da ricordare:** un inibitore ferma il consumo di O₂; un disaccoppiante lo aumenta, con calore."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Secondo i valori attuali adottati nella lezione, quanti ATP si formano in media per ogni NADH mitocondriale ossidato dalla catena respiratoria?",
+  "options": [
+   { "text": "1", "isCorrect": false },
+   { "text": "1,5", "isCorrect": false },
+   { "text": "2,5", "isCorrect": true },
+   { "text": "3", "isCorrect": false },
+   { "text": "4", "isCorrect": false }
+  ],
+  "spiegazione": "Un NADH che entra dal complesso I fa traslocare circa 10 protoni (4 + 4 + 2), e per sintetizzare un ATP ne servono circa 4 — tre attraverso l'ATP sintasi e uno per portare ADP e fosfato nella matrice: 10 : 4 = 2,5. È un valore medio e approssimato.\n\nL'1,5 è il valore del FADH₂ (6 protoni : 4), che salta il complesso I; il 3 è la vecchia stima (P/O = 3), e la domanda chiede i valori attuali; il 4 sono i protoni per ATP, non la resa.\n\n**Da ricordare:** NADH ≈ 10 H⁺ : 4 H⁺/ATP = 2,5; FADH₂ ≈ 6 : 4 = 1,5."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Perché oggi si indica per la respirazione completa del glucosio una resa di circa 30–32 ATP e non più 36–38?",
+  "options": [
+   { "text": "Perché la glicolisi produce meno ATP netti di quanto si pensasse", "isCorrect": false },
+   { "text": "Perché il ciclo di Krebs produce meno NADH di quanto si pensasse", "isCorrect": false },
+   { "text": "Perché il glucosio non viene ossidato completamente a CO₂", "isCorrect": false },
+   { "text": "Perché le cellule disperdono parte dell'energia come calore", "isCorrect": false },
+   { "text": "Perché i valori di 3 e 2 ATP per NADH e FADH₂ erano stime arrotondate, sostituite da 2,5 e 1,5", "isCorrect": true }
+  ],
+  "spiegazione": "Le cifre tradizionali venivano da valori interi: 3 ATP per NADH e 2 per FADH₂. Il calcolo fondato sui protoni realmente pompati (≈ 10 e ≈ 6) e su ≈ 4 protoni per ATP dà 2,5 e 1,5, e quindi 30–32 ATP per glucosio.\n\nNiente è cambiato nel resto del bilancio: la glicolisi rende sempre 2 ATP netti, il ciclo sempre 3 NADH per acetil-CoA, e il glucosio viene ossidato completamente. Una parte dell'energia si disperde davvero come calore, ma la differenza fra 36–38 e 30–32 è di calcolo, non di dissipazione.\n\n**Da ricordare:** 36–38 sono i valori tradizionali (3 e 2); 30–32 quelli attuali (2,5 e 1,5)."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Da quale molecola deriva l'ossigeno liberato nella fotosintesi?",
+  "options": [
+   { "text": "Dalla CO₂, che perde ossigeno quando viene ridotta", "isCorrect": false },
+   { "text": "Dall'acqua, ossidata nel fotosistema II", "isCorrect": true },
+   { "text": "Dal glucosio, che si scinde", "isCorrect": false },
+   { "text": "Dal NADPH, che cede il suo ossigeno", "isCorrect": false },
+   { "text": "Dal 3-fosfoglicerato del ciclo di Calvin", "isCorrect": false }
+  ],
+  "spiegazione": "Per rimpiazzare gli elettroni ceduti da P680 il fotosistema II ossida l'acqua: 2 H₂O → O₂ + 4 H⁺ + 4 e⁻. L'esperimento con acqua marcata con ¹⁸O lo dimostra: l'O₂ prodotto è marcato, e non lo è se il marcatore sta sulla CO₂.\n\nL'ossigeno della CO₂ finisce nei carboidrati e nell'acqua prodotta; il glucosio è un prodotto, non un reagente; il NADPH trasporta elettroni; il ciclo di Calvin non libera O₂, consuma ATP e NADPH.\n\n**Da ricordare:** l'O₂ viene dall'H₂O (fotolisi nel PSII), non dalla CO₂."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Dove si accumulano i protoni nel cloroplasto illuminato e dove si forma l'ATP?",
+  "options": [
+   { "text": "Protoni nello stroma; ATP nel lume del tilacoide", "isCorrect": false },
+   { "text": "Protoni nello spazio intermembrana del cloroplasto; ATP nel citosol", "isCorrect": false },
+   { "text": "Protoni e ATP nel lume del tilacoide", "isCorrect": false },
+   { "text": "Protoni nel lume del tilacoide; ATP nello stroma", "isCorrect": true },
+   { "text": "Protoni nello stroma; ATP nello stroma", "isCorrect": false }
+  ],
+  "spiegazione": "La fotolisi e il citocromo b₆f accumulano protoni nel lume del tilacoide. L'ATP sintasi (CF₀CF₁), con la parte catalitica affacciata sullo stroma, li fa rientrare e forma ATP proprio dove serve al ciclo di Calvin: l'orientamento è invertito rispetto al mitocondrio.\n\nIl gradiente non sta fra le due membrane del cloroplasto, ma attraverso la membrana del tilacoide; e lo stroma si impoverisce di protoni, diventando più alcalino.\n\n**Da ricordare:** cloroplasto: H⁺ nel lume, ATP nello stroma."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nel flusso ciclico di elettroni della fase luminosa, a differenza del flusso non ciclico:",
+  "options": [
+   { "text": "si forma solo ATP, senza NADPH né O₂", "isCorrect": true },
+   { "text": "si forma NADPH ma non ATP", "isCorrect": false },
+   { "text": "l'acqua viene scissa e si libera O₂", "isCorrect": false },
+   { "text": "gli elettroni sono ceduti al NADP⁺ attraverso la ferredossina", "isCorrect": false },
+   { "text": "è coinvolto solo il fotosistema II", "isCorrect": false }
+  ],
+  "spiegazione": "Nel flusso ciclico gli elettroni del fotosistema I tornano, tramite la ferredossina, al citocromo b₆f: il passaggio alimenta il gradiente e quindi l'ATP, ma non c'è fotolisi (nessun O₂) né riduzione del NADP⁺ (nessun NADPH).\n\nLa scissione dell'acqua avviene nel fotosistema II, che qui non è coinvolto; cedere gli elettroni al NADP⁺ è la via **non** ciclica. E il fotosistema del flusso ciclico è il I, non il II.\n\n**Da ricordare:** ciclico = solo PSI, solo ATP. Non ciclico = PSII + PSI, con O₂, NADPH e ATP."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nel ciclo di Calvin la fissazione della CO₂ è catalizzata da un enzima che la lega a un composto a 5 atomi di carbonio. Di quale enzima e di quale composto si tratta?",
+  "options": [
+   { "text": "Citrato sintasi, che lega la CO₂ all'ossalacetato", "isCorrect": false },
+   { "text": "PDH, che lega la CO₂ al piruvato", "isCorrect": false },
+   { "text": "RuBisCO, che lega la CO₂ al 3-fosfoglicerato", "isCorrect": false },
+   { "text": "ATP sintasi, che lega la CO₂ al RuBP", "isCorrect": false },
+   { "text": "RuBisCO, che lega la CO₂ al ribulosio-1,5-bisfosfato (RuBP)", "isCorrect": true }
+  ],
+  "spiegazione": "La RuBisCO carbossila il RuBP (5 C) formando un intermedio instabile a 6 C, che si scinde in due molecole di 3-fosfoglicerato da 3 C ciascuna. Il RuBP viene poi rigenerato nella terza fase del ciclo.\n\nAttenzione alla risposta che nomina l'enzima giusto ma il substrato sbagliato: il 3-fosfoglicerato è il **prodotto** della fissazione, non il composto a 5 C. La citrato sintasi appartiene al ciclo di Krebs, la PDH decarbossila invece di fissare, l'ATP sintasi non tocca il carbonio.\n\n**Da ricordare:** CO₂ + RuBP (5C) —RuBisCO→ 2 × 3-PGA (3C)."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quale affermazione sul confronto tra mitocondrio e cloroplasto è corretta?",
+  "options": [
+   { "text": "Nel mitocondrio i protoni si accumulano nella matrice; nel cloroplasto, nello stroma", "isCorrect": false },
+   { "text": "Nel mitocondrio l'ATP si forma nella matrice; nel cloroplasto, nello stroma", "isCorrect": true },
+   { "text": "In entrambi gli organelli l'ATP si forma nello stesso compartimento in cui si accumulano i protoni", "isCorrect": false },
+   { "text": "Il cloroplasto usa l'O₂ come accettore finale; il mitocondrio usa il NADP⁺", "isCorrect": false },
+   { "text": "Solo il mitocondrio possiede un'ATP sintasi", "isCorrect": false }
+  ],
+  "spiegazione": "In entrambi gli organelli la parte catalitica dell'ATP sintasi si affaccia sul compartimento «interno» — matrice o stroma — ed è lì che l'ATP si forma. I protoni, invece, si accumulano nello spazio intermembrana (mitocondrio) e nel lume del tilacoide (cloroplasto).\n\nQuindi l'ATP si forma nel compartimento **verso** il quale i protoni rientrano, cioè l'opposto di quello in cui si accumulano. I ruoli degli accettori finali sono invertiti nella quarta risposta, e anche il cloroplasto ha la sua ATP sintasi (CF₀CF₁).\n\n**Da ricordare:** stesso principio nei due organelli — elettroni → gradiente di H⁺ → ATP sintasi, con l'ATP formato sul lato interno."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una molecola di glucosio viene convertita in due acetil-CoA. Quale bilancio complessivo si ottiene dalle sole reazioni del ciclo di Krebs, per molecola di glucosio?",
+  "options": [
+   { "text": "6 NADH, 2 FADH₂, 2 GTP e 4 CO₂", "isCorrect": true },
+   { "text": "3 NADH, 1 FADH₂, 1 GTP e 2 CO₂", "isCorrect": false },
+   { "text": "10 NADH, 2 FADH₂, 4 GTP e 6 CO₂", "isCorrect": false },
+   { "text": "8 NADH, 2 FADH₂, 2 GTP e 4 CO₂", "isCorrect": false },
+   { "text": "6 NADH, 4 FADH₂, 2 GTP e 4 CO₂", "isCorrect": false }
+  ],
+  "spiegazione": "Un glucosio dà due acetil-CoA, quindi due giri: ciascuno con 3 NADH, 1 FADH₂, 1 GTP e 2 CO₂. I valori raddoppiano: 6 NADH, 2 FADH₂, 2 GTP, 4 CO₂.\n\nLa seconda risposta è il bilancio di un solo giro; la terza è il totale dell'intero processo (glicolisi + PDH + Krebs); la quarta aggiunge i 2 NADH della PDH, che è **fuori** dal ciclo; la quinta raddoppia il FADH₂ due volte.\n\n**Da ricordare:** dichiarare sempre l'unità — per giro (acetil-CoA) o per glucosio (× 2)."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Il ciclo di Krebs non usa direttamente O₂. Perché rallenta fino a fermarsi se la catena respiratoria è bloccata?",
+  "options": [
+   { "text": "Perché il ciclo consuma O₂ nella sua ultima reazione", "isCorrect": false },
+   { "text": "Perché il blocco impedisce l'ingresso del glucosio nella cellula", "isCorrect": false },
+   { "text": "Perché l'ATP in eccesso inibisce tutti gli enzimi del ciclo", "isCorrect": false },
+   { "text": "Perché NADH e FADH₂ non vengono riossidati e mancano NAD⁺ e FAD ossidati", "isCorrect": true },
+   { "text": "Perché la catena respiratoria rifornisce il ciclo di acetil-CoA", "isCorrect": false }
+  ],
+  "spiegazione": "Le deidrogenasi del ciclo (reazioni 3, 4, 6 e 8) hanno bisogno di NAD⁺ e FAD come accettori. Con la catena bloccata NADH e FADH₂ non vengono riossidati, i coenzimi ossidati si esauriscono e il ciclo rallenta, pur non usando ossigeno in nessuna delle sue reazioni.\n\nL'ultima reazione usa NAD⁺, non O₂; il glucosio entra comunque nella cellula; con la catena bloccata l'ATP **diminuisce**, quindi non può essere lui a inibire; e l'acetil-CoA arriva dalla PDH o dalla β-ossidazione, non dalla catena.\n\n**Da ricordare:** Krebs dipende dalla catena per riavere NAD⁺ e FAD."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un NADH mitocondriale cede i suoi elettroni al complesso I. Quanti protoni vengono traslocati complessivamente per coppia di elettroni, fino alla riduzione di ½ O₂ ad H₂O?",
+  "options": [
+   { "text": "4", "isCorrect": false },
+   { "text": "6", "isCorrect": false },
+   { "text": "10", "isCorrect": true },
+   { "text": "12", "isCorrect": false },
+   { "text": "20", "isCorrect": false }
+  ],
+  "spiegazione": "Gli elettroni attraversano i complessi I, III e IV: 4 + 4 + 2 = 10 protoni traslocati (il complesso II non è sul percorso e comunque non pompa). Con ≈ 4 protoni per ATP si ottiene la resa di 2,5 ATP per NADH.\n\nIl 4 sono solo i protoni del complesso I; il 6 è il percorso del FADH₂ (complessi III e IV); il 12 si ottiene sommando i 2 protoni **consumati** dalla matrice per fare H₂O, che non attraversano la membrana; il 20 vale per due NADH.\n\n**Da ricordare:** NADH: 4 + 4 + 2 = 10 H⁺; FADH₂: 4 + 2 = 6 H⁺."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "L'oligomicina blocca il canale F₀ dell'ATP sintasi in mitocondri isolati che respirano. Che cosa ci si aspetta?",
+  "options": [
+   { "text": "Aumento del consumo di O₂, perché la catena lavora senza freno", "isCorrect": false },
+   { "text": "Dissipazione del gradiente protonico come calore", "isCorrect": false },
+   { "text": "Blocco del trasferimento di elettroni dal NADH al complesso I", "isCorrect": false },
+   { "text": "Aumento della sintesi di ATP per la maggiore forza protonmotrice", "isCorrect": false },
+   { "text": "Aumento del gradiente protonico e rallentamento del consumo di O₂", "isCorrect": true }
+  ],
+  "spiegazione": "Se i protoni non possono rientrare attraverso F₀ il gradiente aumenta, e pompare altri protoni diventa sempre più difficile: la catena rallenta e il consumo di O₂ cala. L'ATP non si forma perché il canale è chiuso, nonostante il gradiente sia alto.\n\nAumento del consumo di O₂ e dissipazione in calore sono gli effetti di un disaccoppiante, che fa l'opposto (apre il rientro); bloccare il complesso I è il rotenone, che agisce a monte.\n\n**Da ricordare:** inibire la catena ferma il consumo di O₂ e il gradiente cala; inibire l'ATP sintasi ferma il consumo di O₂ con il gradiente alto."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una persona intossicata da cianuro ha il sangue ricco di O₂, ma le sue cellule soffocano. Perché?",
+  "options": [
+   { "text": "Il cianuro impedisce all'emoglobina di legare l'ossigeno", "isCorrect": false },
+   { "text": "Il cianuro blocca il complesso IV: l'ossigeno non può essere utilizzato come accettore finale e l'ATP diminuisce", "isCorrect": true },
+   { "text": "Il cianuro distrugge fisicamente la membrana mitocondriale interna e blocca ogni scambio", "isCorrect": false },
+   { "text": "Il cianuro blocca gli enzimi della glicolisi, riducendo la produzione di NADH nel citosol", "isCorrect": false },
+   { "text": "Il cianuro disaccoppia la catena e dissipa il gradiente protonico sotto forma di calore", "isCorrect": false }
+  ],
+  "spiegazione": "Il cianuro si lega al ferro dell'eme del citocromo c ossidasi (complesso IV): gli elettroni non raggiungono l'O₂, la catena si ferma e la sintesi di ATP crolla. L'ossigeno nel sangue c'è, ma la cellula non può usarlo.\n\nNon agisce sull'emoglobina (quello è, in parte, il monossido di carbonio) e non distrugge la membrana: si lega a un enzima. La glicolisi non è il bersaglio — al contrario, aumenta per compensare. E non è un disaccoppiante: un disaccoppiante farebbe **aumentare** il consumo di O₂, il cianuro lo azzera.\n\n**Da ricordare:** cianuro: ossigeno disponibile ma non utilizzabile; il bersaglio è il complesso IV."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Si assumano 2,5 ATP per NADH, 1,5 per FADH₂, 1 ATP per ogni GTP e la navetta malato-aspartato per il NADH citosolico. Quanti ATP si ottengono in totale per molecola di glucosio?",
+  "options": [
+   { "text": "28", "isCorrect": false },
+   { "text": "30", "isCorrect": false },
+   { "text": "32", "isCorrect": true },
+   { "text": "36", "isCorrect": false },
+   { "text": "38", "isCorrect": false }
+  ],
+  "spiegazione": "Direttamente: 2 ATP netti dalla glicolisi + 2 GTP da Krebs = 4. Dai coenzimi: 10 NADH (2 glicolisi + 2 PDH + 6 Krebs) × 2,5 = 25, e 2 FADH₂ × 1,5 = 3. Totale 4 + 25 + 3 = **32** ATP per glucosio.\n\nIl 28 è la sola quota ossidativa (25 + 3): manca l'ATP prodotto direttamente. Il 30 si ottiene con l'altra navetta, quella del glicerolo-3-fosfato, in cui i 2 NADH citosolici valgono 1,5 ciascuno. Il 36 e il 38 sono i valori tradizionali, con 3 e 2 ATP per coenzima.\n\n**Da ricordare:** 32 = 4 diretti + 28 ossidativi con la navetta malato-aspartato; 30 con quella del glicerolo-3-fosfato."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Quanti ATP e quanti NADPH sono necessari al ciclo di Calvin per ottenere una molecola netta di G3P?",
+  "options": [
+   { "text": "9 ATP e 6 NADPH", "isCorrect": true },
+   { "text": "3 ATP e 2 NADPH", "isCorrect": false },
+   { "text": "6 ATP e 6 NADPH", "isCorrect": false },
+   { "text": "18 ATP e 12 NADPH", "isCorrect": false },
+   { "text": "6 ATP e 3 NADPH", "isCorrect": false }
+  ],
+  "spiegazione": "Per ogni CO₂ fissata servono 3 ATP e 2 NADPH. Una G3P netta ha 3 C, quindi richiede la fissazione di 3 CO₂, cioè tre giri: 3 × 3 = 9 ATP e 3 × 2 = 6 NADPH (6 ATP e 6 NADPH nella riduzione, 3 ATP nella rigenerazione del RuBP).\n\nIl «3 ATP e 2 NADPH» è un solo giro, che da solo non produce alcuna G3P netta; il «6 e 6» dimentica i 3 ATP della rigenerazione; il «18 e 12» è il bilancio per una molecola di glucosio (6 CO₂).\n\n**Da ricordare:** per CO₂ 3 ATP + 2 NADPH; per G3P netta (3 CO₂) 9 + 6; per glucosio (6 CO₂) 18 + 12."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "L'idrolisi dell'ATP libera ADP e ……",
+  "options": [
+   { "text": "fosfato", "isCorrect": true },
+   { "text": "fosfato inorg.", "isCorrect": true },
+   { "text": "P inorganico", "isCorrect": true },
+   { "text": "ortofosfato", "isCorrect": true },
+   { "text": "Pi", "isCorrect": true },
+   { "text": "Pᵢ", "isCorrect": true }
+  ],
+  "spiegazione": "ATP + H₂O → ADP + Pᵢ: l'idrolisi del legame fosfoanidridico terminale libera un gruppo **fosfato inorganico**, che l'ATP può anche trasferire a un substrato.\n\nIl pirofosfato (PPᵢ) è un composto diverso, con due fosfati, prodotto da altre reazioni: non va bene."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "La perdita di elettroni da parte di una molecola è detta ……",
+  "options": [
+   { "text": "ossidazione", "isCorrect": true },
+   { "text": "ossidata", "isCorrect": true }
+  ],
+  "spiegazione": "Ossidazione = perdita di elettroni (o di idrogeno); riduzione = acquisto. Le due metà avvengono sempre insieme: se una molecola si ossida, un'altra si riduce.\n\n«Riduzione» è l'acquisto di elettroni, cioè l'esatto contrario."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "Le tre reazioni irreversibili della glicolisi sono catalizzate dall'esochinasi (o glucochinasi), dalla fosfofruttochinasi-1 e dalla ……",
+  "options": [
+   { "text": "piruvato chinasi", "isCorrect": true },
+   { "text": "piruvatochinasi", "isCorrect": true },
+   { "text": "PK", "isCorrect": true }
+  ],
+  "spiegazione": "La piruvato chinasi catalizza la decima reazione — fosfoenolpiruvato → piruvato, con formazione di ATP a livello del substrato. Le tre reazioni irreversibili (1, 3, 10) sono anche i punti di regolazione della via.\n\nLa fosfoglicerato chinasi (reazione 7) forma ATP ma è reversibile, quindi non è una risposta accettabile."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "Nella fermentazione lattica il piruvato accetta gli elettroni del NADH e viene ridotto a ……",
+  "options": [
+   { "text": "lattato", "isCorrect": true },
+   { "text": "acido lattico", "isCorrect": true }
+  ],
+  "spiegazione": "Il piruvato (3 C) viene ridotto a lattato (3 C) e il NADH si riossida a NAD⁺, che può rientrare nella glicolisi.\n\nL'etanolo si forma nella fermentazione alcolica dei lieviti, con rilascio di CO₂: è un altro processo."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "L'enzima del ciclo di Krebs legato alla membrana mitocondriale interna, che coincide con il complesso II della catena respiratoria, è la succinato ……",
+  "options": [
+   { "text": "deidrogenasi", "isCorrect": true },
+   { "text": "deidrogenasi SDH", "isCorrect": true },
+   { "text": "DH", "isCorrect": true }
+  ],
+  "spiegazione": "La succinato deidrogenasi (SDH, reazione 6) ossida il succinato a fumarato riducendo il FAD a FADH₂ e cede gli elettroni all'ubichinone: è l'unico enzima del ciclo inserito nella membrana interna, e non pompa protoni.\n\nIsocitrato deidrogenasi e malato deidrogenasi sono invece enzimi solubili della matrice, NAD⁺-dipendenti."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "Il trasportatore mobile che porta gli elettroni dal complesso III al complesso IV è il citocromo …… (una lettera)",
+  "options": [
+   { "text": "c", "isCorrect": true },
+   { "text": "citocromo c", "isCorrect": true },
+   { "text": "cit c", "isCorrect": true }
+  ],
+  "spiegazione": "Il citocromo c è una proteina solubile dello spazio intermembrana e trasporta un elettrone alla volta dal complesso III (citocromo bc₁) al complesso IV (citocromo c ossidasi).\n\nL'ubichinone (coenzima Q) è l'altro trasportatore mobile, ma porta gli elettroni dai complessi I e II al III."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "L'accettore finale degli elettroni nel flusso non ciclico della fase luminosa è lo ione …… (sigla)",
+  "options": [
+   { "text": "NADP⁺", "isCorrect": true },
+   { "text": "NADP+", "isCorrect": true },
+   { "text": "NADP", "isCorrect": true }
+  ],
+  "spiegazione": "Gli elettroni, dal fotosistema I attraverso la ferredossina, riducono il NADP⁺ a NADPH, che verrà usato nel ciclo di Calvin.\n\nIl NAD⁺ è il coenzima del catabolismo; l'ossigeno è l'accettore finale della respirazione, non della fase luminosa."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "Con 2,5 ATP per NADH, 1,5 per FADH₂ e contando 1 GTP come 1 ATP, l'ossidazione completa di una molecola di piruvato (PDH + ciclo di Krebs) rende …… ATP",
+  "options": [
+   { "text": "12,5", "isCorrect": true },
+   { "text": "12,5 ATP", "isCorrect": true }
+  ],
+  "spiegazione": "PDH: 1 NADH = 2,5. Krebs, un giro (per acetil-CoA): 3 NADH = 7,5; 1 FADH₂ = 1,5; 1 GTP = 1. Totale 2,5 + 7,5 + 1,5 + 1 = **12,5 ATP per piruvato**.\n\nAttenzione all'unità: 25 è il valore per i due piruvato di un glucosio, e 32 il totale del glucosio. Il 10 si ottiene dimenticando GTP e FADH₂."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "Per fissare 6 molecole di CO₂ (cioè per sintetizzare l'equivalente di una molecola di glucosio) il ciclo di Calvin consuma …… ATP",
+  "options": [
+   { "text": "18", "isCorrect": true },
+   { "text": "18 ATP", "isCorrect": true }
+  ],
+  "spiegazione": "Per ogni CO₂ occorrono 3 ATP: 6 × 3 = 18 ATP, insieme a 6 × 2 = 12 NADPH. Corrisponde a sei giri del ciclo e a due G3P nette.\n\n9 ATP è il valore per 3 CO₂, cioè per una sola G3P netta; 3 è il valore per una CO₂."
+ },
+ {
+  "subject": "Biologia",
+  "topic": "SF-BIO-01",
+  "type": "COMPLETAMENTO",
+  "text": "Per sintetizzare una molecola di glucosio, la fotosintesi libera …… molecole di O₂",
+  "options": [
+   { "text": "6", "isCorrect": true },
+   { "text": "6 O₂", "isCorrect": true },
+   { "text": "6 O2", "isCorrect": true }
+  ],
+  "spiegazione": "Ogni O₂ deriva dalla fotolisi di 2 H₂O e libera 4 elettroni; per ridurre 6 CO₂ servono 12 NADPH, cioè 24 elettroni: 24 : 4 = 6 O₂. Torna con l'equazione complessiva, 6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O.\n\nIl 12 è il numero di molecole d'acqua scisse (due per ogni O₂); le 6 CO₂ sono il substrato, non il prodotto."
+ }
+]
