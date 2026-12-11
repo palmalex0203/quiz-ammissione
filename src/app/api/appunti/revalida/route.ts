@@ -1,6 +1,7 @@
 import { revalidateTag } from "next/cache";
 import { NOTES_TAG } from "@/lib/notes";
 import { LEZIONI_TAG } from "@/lib/lezioni";
+import { ESERCITAZIONI_TAG } from "@/lib/esercitazione-dispensa";
 
 /**
  * Svuota la cache dei contenuti didattici: appunti e lezioni.
@@ -37,6 +38,9 @@ export async function POST(request: Request) {
   // argomento è deprecata in questa versione di Next.
   revalidateTag(NOTES_TAG, "max");
   revalidateTag(LEZIONI_TAG, "max");
+  // Anche il legame fra dispensa ed esercitazione: cambia quando uno script
+  // assegna il codice della dispensa al `topic` delle domande.
+  revalidateTag(ESERCITAZIONI_TAG, "max");
 
-  return Response.json({ ok: true, svuotate: [NOTES_TAG, LEZIONI_TAG] });
+  return Response.json({ ok: true, svuotate: [NOTES_TAG, LEZIONI_TAG, ESERCITAZIONI_TAG] });
 }
