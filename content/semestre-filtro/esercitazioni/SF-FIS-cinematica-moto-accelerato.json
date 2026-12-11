@@ -1,0 +1,276 @@
+[
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nel moto uniformemente accelerato, quale grafico è rappresentato da una retta?",
+  "options": [
+   { "text": "Quello della velocità in funzione del tempo", "isCorrect": true },
+   { "text": "Quello della posizione in funzione del tempo", "isCorrect": false },
+   { "text": "Tutti e due", "isCorrect": false },
+   { "text": "Nessuno dei due: sono entrambi parabole", "isCorrect": false },
+   { "text": "Quello della posizione in funzione del tempo, ma solo se il corpo parte da fermo", "isCorrect": false }
+  ],
+  "spiegazione": "Nel moto uniformemente accelerato la **velocità** cresce in modo costante — di tanti m/s ogni secondo — quindi il grafico velocità-tempo è una **retta**, la cui pendenza è l'accelerazione.\n\nIl diagramma orario, cioè posizione-tempo, è invece una **parabola**: nella legge s = s₀ + v₀t + ½at² la posizione dipende dal **quadrato** del tempo. E resta una parabola anche partendo da fermo (s = ½at²): la partenza da fermo elimina il termine v₀t, non il t².\n\nÈ lo scambio più comune del capitolo: nel moto uniforme la retta è nel diagramma orario, nel moto accelerato è nel grafico della velocità."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un'automobile viaggia in autostrada a 130 km/h e l'ago del tachimetro resta immobile. Che cosa si può dire del suo moto?",
+  "options": [
+   { "text": "L'accelerazione è grande, perché la velocità è grande", "isCorrect": false },
+   { "text": "L'accelerazione è nulla", "isCorrect": true },
+   { "text": "L'accelerazione è costante e diversa da zero", "isCorrect": false },
+   { "text": "Il moto è uniformemente accelerato", "isCorrect": false },
+   { "text": "La velocità istantanea è diversa dalla velocità media", "isCorrect": false }
+  ],
+  "spiegazione": "L'accelerazione misura **quanto cambia la velocità**, non quanto la velocità è grande: a = Δv/Δt. Se il tachimetro è immobile la velocità non cambia, quindi Δv = 0 e **a = 0**, anche a 130 km/h.\n\nUn corpo con accelerazione nulla può essere fermo (v = 0) oppure muoversi a velocità costante: sono due casi dello stesso moto uniforme. E nel moto uniforme velocità media e velocità istantanea **coincidono**, per definizione.\n\nDa ricordare: velocità grande ≠ accelerazione grande. Sono due grandezze diverse, e una può essere enorme mentre l'altra è zero."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "In assenza di aria, un sasso di 2 kg e una pallina di 20 g vengono lasciati cadere dalla stessa altezza nello stesso istante. Che cosa accade?",
+  "options": [
+   { "text": "Arriva prima il sasso, perché ha massa maggiore", "isCorrect": false },
+   { "text": "Arriva prima la pallina, perché è più leggera", "isCorrect": false },
+   { "text": "Arrivano insieme, perché l'accelerazione di gravità non dipende dalla massa", "isCorrect": true },
+   { "text": "Arriva prima il sasso, ma solo se l'altezza è abbastanza grande", "isCorrect": false },
+   { "text": "La pallina resta sospesa, perché la sua massa è trascurabile", "isCorrect": false }
+  ],
+  "spiegazione": "È il risultato degli esperimenti di Galileo: nella caduta libera tutti i corpi hanno la **stessa accelerazione**, g = 9,8 m/s², **indipendentemente dalla massa**. Le leggi del moto, h = ½gt² e v = gt, non contengono la massa: a parità di altezza il tempo di caduta è lo stesso.\n\nE nella realtà, perché una piuma arriva dopo? Per la **resistenza dell'aria**, che dipende da forma e superficie — non per la massa. Il testo dice «in assenza di aria» proprio per togliere di mezzo quell'effetto.\n\nL'altezza non cambia nulla: se partono insieme, restano appaiate per tutta la caduta."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Nel grafico della velocità in funzione del tempo, l'area compresa fra la linea e l'asse dei tempi rappresenta:",
+  "options": [
+   { "text": "l'accelerazione media", "isCorrect": false },
+   { "text": "la velocità media", "isCorrect": false },
+   { "text": "la pendenza del diagramma orario", "isCorrect": false },
+   { "text": "lo spazio percorso", "isCorrect": true },
+   { "text": "il tempo impiegato", "isCorrect": false }
+  ],
+  "spiegazione": "L'area si ottiene moltiplicando una velocità per un tempo, e velocità × tempo = **spazio**. Vale per qualunque moto:\n\n- moto **uniforme**: l'area è un **rettangolo**, Δs = v · t;\n- moto accelerato **da fermo**: l'area è un **triangolo**, Δs = ½ · v · t = ½ · a · t²;\n- moto accelerato con v₀ ≠ 0: l'area è un **trapezio**, cioè v₀t + ½at².\n\nIl ½ delle formule e il «diviso due» dell'area del triangolo sono la stessa cosa detta in due modi.\n\nL'**accelerazione**, invece, è la **pendenza** di quel grafico, non la sua area: attenzione a non scambiare le due letture."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un'auto percorre metà del tragitto a 40 km/h e l'altra metà a 60 km/h. La sua velocità media sull'intero tragitto:",
+  "options": [
+   { "text": "è 50 km/h, la media fra le due velocità", "isCorrect": false },
+   { "text": "è 100 km/h, la somma delle due velocità", "isCorrect": false },
+   { "text": "non si può calcolare senza conoscere la lunghezza del tragitto", "isCorrect": false },
+   { "text": "è 20 km/h, la differenza fra le due velocità", "isCorrect": false },
+   { "text": "è minore di 50 km/h", "isCorrect": true }
+  ],
+  "spiegazione": "La velocità media è **spazio totale diviso tempo totale**, non la media delle velocità. E il tempo passato nella metà lenta è **maggiore** di quello passato nella metà veloce: quindi la parte a 40 km/h pesa di più, e il risultato scende sotto 50.\n\nIl conto, con una distanza totale 2d: t = d/40 + d/60 = 3d/120 + 2d/120 = 5d/120. Allora v = 2d : (5d/120) = 240/5 = **48 km/h**.\n\nNota che la **d si semplifica**: la lunghezza del tragitto non serve, ed è il motivo per cui la terza risposta è sbagliata.\n\nMediare le velocità è l'errore più frequente di tutto il capitolo."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una palla viene lanciata verticalmente verso l'alto. Nell'istante in cui raggiunge il punto più alto:",
+  "options": [
+   { "text": "la velocità è nulla, l'accelerazione vale g", "isCorrect": true },
+   { "text": "velocità e accelerazione sono entrambe nulle", "isCorrect": false },
+   { "text": "la velocità è massima e l'accelerazione nulla", "isCorrect": false },
+   { "text": "l'accelerazione cambia verso e punta verso l'alto", "isCorrect": false },
+   { "text": "l'accelerazione è nulla, perché per un istante la palla è ferma", "isCorrect": false }
+  ],
+  "spiegazione": "Nel punto più alto la palla **si ferma** per un istante: la velocità passa da positiva a negativa e in quell'istante vale **zero**. L'accelerazione invece non si interrompe mai: la gravità continua ad agire, **g = 9,8 m/s², diretta verso il basso**, in salita, in cima e in discesa.\n\nÈ l'esempio che smonta l'idea che velocità nulla implichi accelerazione nulla: se l'accelerazione fosse zero la palla resterebbe sospesa in aria, invece ricade.\n\nE l'accelerazione non cambia verso durante il volo: è sempre verso il basso. Quello che cambia verso è la **velocità**."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "In un diagramma orario (posizione in funzione del tempo), un tratto orizzontale indica che il corpo:",
+  "options": [
+   { "text": "si muove di moto uniforme", "isCorrect": false },
+   { "text": "è fermo", "isCorrect": true },
+   { "text": "torna verso l'origine", "isCorrect": false },
+   { "text": "si muove con accelerazione costante", "isCorrect": false },
+   { "text": "ha velocità massima", "isCorrect": false }
+  ],
+  "spiegazione": "In un tratto orizzontale il tempo scorre ma la **posizione non cambia**: Δs = 0, quindi v = Δs/Δt = **0**. Il corpo è fermo.\n\nLe altre letture del diagramma orario:\n\n- tratto che **sale** → il corpo si allontana nel verso positivo;\n- tratto che **scende** → il corpo torna verso l'origine (velocità negativa);\n- **più inclinato** → più veloce, perché la velocità è la pendenza.\n\nAttenzione a non confondere i due grafici: una linea **orizzontale** nel grafico *velocità*-tempo significa invece velocità costante, cioè moto uniforme — che è un'altra cosa."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un'auto frena uniformemente fino ad arrestarsi. Durante la frenata:",
+  "options": [
+   { "text": "velocità e accelerazione hanno lo stesso verso", "isCorrect": false },
+   { "text": "l'accelerazione è nulla", "isCorrect": false },
+   { "text": "l'accelerazione ha verso opposto a quello della velocità", "isCorrect": true },
+   { "text": "il moto non è più uniformemente accelerato, perché l'accelerazione è negativa", "isCorrect": false },
+   { "text": "la velocità resta costante e l'accelerazione diminuisce", "isCorrect": false }
+  ],
+  "spiegazione": "Frenare significa che la velocità **diminuisce**: Δv < 0, quindi a = Δv/Δt è **negativa**, cioè l'accelerazione punta nel verso **opposto** al moto. È questo, e non altro, il significato di «decelerazione».\n\nDue conseguenze pratiche:\n\n- il moto è ancora **uniformemente accelerato**, perché l'accelerazione è costante: il segno non cambia il tipo di moto. Non esistono «formule della decelerazione» a parte — si usano le stesse, mettendo l'accelerazione **col suo segno**;\n- se l'accelerazione fosse nulla l'auto continuerebbe alla stessa velocità, cioè non frenerebbe affatto."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Cammini 100 m verso destra e poi 100 m verso sinistra, tornando esattamente al punto di partenza. Lo spostamento e la distanza percorsa valgono rispettivamente:",
+  "options": [
+   { "text": "200 m e 200 m", "isCorrect": false },
+   { "text": "0 m e 0 m", "isCorrect": false },
+   { "text": "200 m e 0 m", "isCorrect": false },
+   { "text": "0 m e 200 m", "isCorrect": true },
+   { "text": "100 m e 200 m", "isCorrect": false }
+  ],
+  "spiegazione": "Sono due grandezze diverse, e questa è la domanda che le distingue.\n\n- Lo **spostamento** è la variazione di posizione, Δs = s_finale − s_iniziale: dipende **solo dai due estremi**. Tornando al punto di partenza vale **0**.\n- La **distanza percorsa** conta tutta la strada fatta, senza badare al verso: **200 m**.\n\nConseguenza che le domande sfruttano spesso: in un percorso di andata e ritorno la **velocità media calcolata come spostamento diviso tempo è nulla**, pur avendo camminato per minuti. Lo spostamento è una grandezza vettoriale, la distanza percorsa è uno scalare sempre positivo."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due passeggeri sono seduti nello stesso vagone di un treno che viaggia a 300 km/h rispetto alla stazione. Quale affermazione è corretta?",
+  "options": [
+   { "text": "Sono in moto l'uno rispetto all'altro a 300 km/h", "isCorrect": false },
+   { "text": "Sono fermi, in senso assoluto", "isCorrect": false },
+   { "text": "Sono in moto rispetto alla stazione, ma non si può dire se siano fermi fra loro", "isCorrect": false },
+   { "text": "La loro velocità rispetto alla stazione non è definita", "isCorrect": false },
+   { "text": "Sono fermi l'uno rispetto all'altro e in moto a 300 km/h rispetto alla stazione", "isCorrect": true }
+  ],
+  "spiegazione": "Il moto è **relativo**: una velocità ha senso solo se si dice **rispetto a quale sistema di riferimento** è misurata. Rispetto al vagone i due passeggeri non cambiano posizione, quindi sono **fermi**; rispetto alla stazione cambiano posizione, quindi si muovono a **300 km/h**. Le due affermazioni sono vere **insieme**, e non si contraddicono.\n\nPer la stessa ragione «fermo in senso assoluto» non significa nulla: non esiste un riferimento privilegiato rispetto al quale misurare il moto vero.\n\nQuando una domanda ti dà una velocità, chiediti sempre: rispetto a che cosa?"
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un'auto parte da fermo e accelera uniformemente di 2,5 m/s². Dopo 8 s la sua velocità vale …… m/s",
+  "options": [
+   { "text": "20", "isCorrect": true },
+   { "text": "20 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "Si usa la legge della velocità, v = v₀ + a·t. Partendo da fermo v₀ = 0, quindi v = a·t:\n\nv = 2,5 · 8 = **20 m/s**\n\nControllo del significato: 2,5 m/s² vuol dire «2,5 m/s in più ogni secondo»; in 8 secondi, 8 × 2,5 = 20 m/s. La formula non è altro che questo conto."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un'auto parte da fermo e accelera uniformemente di 2,5 m/s². Nei primi 8 s percorre …… m",
+  "options": [
+   { "text": "80", "isCorrect": true },
+   { "text": "80 m", "isCorrect": true }
+  ],
+  "spiegazione": "Si usa la legge oraria s = s₀ + v₀t + ½at². Partendo dall'origine e da fermo restano solo i ½at²:\n\ns = ½ · 2,5 · 8² = ½ · 2,5 · 64 = **80 m**\n\nVerifica con la velocità media: la velocità è passata da 0 a 20 m/s in modo uniforme, quindi in media 10 m/s; 10 · 8 = 80 m. Torna.\n\nAttenzione all'errore classico: 20 · 8 = 160 m sarebbe lo spazio percorso **se** l'auto avesse tenuto 20 m/s per tutti gli 8 secondi. Invece quella velocità l'ha raggiunta solo alla fine: lo spazio è la **metà**."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un treno passa da 10 m/s a 25 m/s in 30 s. La sua accelerazione media vale …… m/s²",
+  "options": [
+   { "text": "0,5", "isCorrect": true },
+   { "text": "0,5 m/s²", "isCorrect": true },
+   { "text": "0,5 m/s2", "isCorrect": true }
+  ],
+  "spiegazione": "Si applica la definizione di accelerazione media, a = Δv/Δt, ricordando che Δ significa «finale meno iniziale»:\n\nΔv = 25 − 10 = 15 m/s, quindi a = 15 : 30 = **0,5 m/s²**\n\nL'errore da evitare è usare la velocità finale al posto della sua variazione: 25 : 30 = 0,83 m/s² è sbagliato, perché il treno non partiva da fermo."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un sasso viene lasciato cadere da fermo da un ponte e tocca l'acqua dopo 3 s. Assumendo g = 9,8 m/s², arriva con una velocità di …… m/s",
+  "options": [
+   { "text": "29,4", "isCorrect": true },
+   { "text": "29,4 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "La caduta libera è un moto uniformemente accelerato con a = g. Partendo da fermo:\n\nv = g · t = 9,8 · 3 = **29,4 m/s**\n\nSono circa 106 km/h (29,4 × 3,6): dopo soli 3 secondi di caduta. È un buon modo per ricordare quanto rapidamente la gravità porti un corpo ad alta velocità."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un sasso viene lasciato cadere da fermo da un ponte e tocca l'acqua dopo 3 s (g = 9,8 m/s²). Il ponte è alto …… m",
+  "options": [
+   { "text": "44,1", "isCorrect": true },
+   { "text": "44,1 m", "isCorrect": true }
+  ],
+  "spiegazione": "Con la legge oraria della caduta libera da fermo, h = ½ · g · t²:\n\nh = ½ · 9,8 · 3² = ½ · 9,8 · 9 = **44,1 m**\n\nAttenzione a non moltiplicare la velocità finale per il tempo (29,4 · 3 = 88,2 m): il sasso non ha viaggiato a 29,4 m/s per tutti e 3 i secondi, quella velocità l'ha raggiunta solo all'arrivo. Con la velocità **media**, che è 14,7 m/s, si ritrova il risultato giusto: 14,7 · 3 = 44,1 m."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un'auto che viaggia a 30 m/s frena uniformemente e si arresta dopo 90 m. Il modulo della sua accelerazione vale …… m/s²",
+  "options": [
+   { "text": "5", "isCorrect": true },
+   { "text": "5 m/s²", "isCorrect": true },
+   { "text": "5 m/s2", "isCorrect": true }
+  ],
+  "spiegazione": "Il tempo non è noto e non è richiesto: serve la legge senza il tempo, v² = v₀² + 2·a·Δs. L'auto si arresta, quindi v = 0:\n\n0 = 30² + 2 · a · 90 → 0 = 900 + 180 · a → a = −900 : 180 = −5 m/s²\n\nIl segno meno dice che l'accelerazione è opposta al moto, cioè che sta frenando; il suo **modulo** è **5 m/s²**, che è quanto chiede la domanda.\n\n(La richiesta è il modulo proprio per non far dipendere la risposta dal verso scelto come positivo: il valore con segno è −5 m/s².)"
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un'auto che viaggia a 30 m/s frena uniformemente con un'accelerazione di modulo 5 m/s². Si arresta dopo …… s",
+  "options": [
+   { "text": "6", "isCorrect": true },
+   { "text": "6 s", "isCorrect": true }
+  ],
+  "spiegazione": "Dalla legge della velocità v = v₀ + a·t, con v = 0 (si arresta) e a = −5 m/s²:\n\n0 = 30 − 5 · t → t = 30 : 5 = **6 s**\n\nSi può anche ragionare a parole, senza formule: l'auto perde 5 m/s ogni secondo, e deve perderne 30 in tutto, quindi servono 6 secondi.\n\nVerifica incrociata con lo spazio: la velocità media della frenata è (30 + 0)/2 = 15 m/s, e 15 · 6 = 90 m, cioè i 90 m dell'esercizio precedente."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Una moto viaggia a velocità costante di 90 km/h. Espressa nell'unità del Sistema Internazionale, la sua velocità vale …… m/s",
+  "options": [
+   { "text": "25", "isCorrect": true },
+   { "text": "25 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "L'unità del S.I. per la velocità è il **metro al secondo**. Per passare da km/h a m/s si **divide per 3,6**:\n\n90 : 3,6 = **25 m/s**\n\nIl 3,6 viene dal fatto che 1 km/h = 1000 m : 3600 s. Il controllo per non sbagliare verso: il numero in **km/h è sempre il più grande** dei due, perché un'ora è molto più lunga di un secondo. Se ti fosse venuto 324, avresti moltiplicato invece di dividere.\n\nDa riconoscere a vista: 36 km/h = 10 m/s, 72 km/h = 20 m/s, 90 km/h = 25 m/s."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Una palla viene lanciata verticalmente verso l'alto con velocità iniziale di 19,6 m/s (g = 9,8 m/s²). Raggiunge il punto più alto dopo …… s",
+  "options": [
+   { "text": "2", "isCorrect": true },
+   { "text": "2 s", "isCorrect": true }
+  ],
+  "spiegazione": "Nel punto più alto la velocità è **nulla**: è questa la condizione che traduce «punto più alto» in matematica. La gravità frena la palla di 9,8 m/s ogni secondo, quindi dalla legge v = v₀ − g·t con v = 0:\n\n0 = 19,6 − 9,8 · t → t = 19,6 : 9,8 = **2 s**\n\nLa salita dura 2 s e, per simmetria, la discesa fino al punto di partenza dura altri 2 s: il volo completo è di 4 s."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Una palla viene lanciata verticalmente verso l'alto con velocità iniziale di 19,6 m/s (g = 9,8 m/s²). L'altezza massima che raggiunge vale …… m",
+  "options": [
+   { "text": "19,6", "isCorrect": true },
+   { "text": "19,6 m", "isCorrect": true }
+  ],
+  "spiegazione": "Due strade, stesso risultato.\n\nCon la legge senza il tempo, v² = v₀² − 2·g·h e v = 0 nel punto più alto:\n\nh = v₀² : (2g) = 19,6² : 19,6 = 384,16 : 19,6 = **19,6 m**\n\nCon la velocità media, sapendo dall'esercizio precedente che la salita dura 2 s: la velocità passa da 19,6 a 0 m/s, quindi in media 9,8 m/s, e 9,8 · 2 = 19,6 m.\n\nChe altezza e velocità iniziale vengano lo stesso numero è una coincidenza di questi dati, non una regola."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un ciclista percorre 300 m in 40 s e, subito dopo, altri 100 m in 10 s, sempre nello stesso verso. La sua velocità media sull'intero percorso vale …… m/s",
+  "options": [
+   { "text": "8", "isCorrect": true },
+   { "text": "8 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "La velocità media è **spazio totale diviso tempo totale**:\n\nv = (300 + 100) : (40 + 10) = 400 : 50 = **8 m/s**\n\nL'errore da evitare è mediare le due velocità: 300/40 = 7,5 m/s e 100/10 = 10 m/s, la cui media sarebbe 8,75 m/s. È sbagliato, perché i due tratti sono stati percorsi in tempi diversi — il primo dura quattro volte il secondo e quindi pesa quattro volte di più."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un corpo si muove di moto uniformemente accelerato con velocità iniziale di 4 m/s e accelerazione di 3 m/s². Nei primi 6 s percorre …… m",
+  "options": [
+   { "text": "78", "isCorrect": true },
+   { "text": "78 m", "isCorrect": true }
+  ],
+  "spiegazione": "Qui la velocità iniziale **non** è nulla, quindi la legge oraria va usata per intero: s = v₀·t + ½·a·t².\n\ns = 4 · 6 + ½ · 3 · 6² = 24 + ½ · 3 · 36 = 24 + 54 = **78 m**\n\nI due pezzi si leggono sul grafico velocità-tempo: 24 m è il **rettangolo** (la parte di strada che il corpo avrebbe fatto mantenendo i 4 m/s iniziali), 54 m è il **triangolo** aggiunto dall'accelerazione.\n\nDimenticare il termine v₀t — e rispondere 54 — è l'errore più comune quando il corpo non parte da fermo."
+ }
+]
