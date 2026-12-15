@@ -1,0 +1,195 @@
+[
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un punto materiale si muove lungo l'asse x secondo la legge oraria x = 10t + 5t², con x espresso in metri e t in secondi. Qual è la velocità media nei primi 2 secondi di moto?",
+  "options": [
+   { "text": "10 m/s", "isCorrect": false },
+   { "text": "15 m/s", "isCorrect": false },
+   { "text": "20 m/s", "isCorrect": true },
+   { "text": "25 m/s", "isCorrect": false },
+   { "text": "30 m/s", "isCorrect": false }
+  ],
+  "spiegazione": "La velocità media è **spostamento diviso tempo**: basta valutare la legge oraria agli estremi dell'intervallo.\n\nx(0) = 0 m\nx(2) = 10·2 + 5·2² = 20 + 20 = 40 m\n\nv media = 40 : 2 = **20 m/s**\n\nAttenzione a non confondere la velocità **media** con quella **istantanea** a t = 2 s: confrontando la legge con s = v₀t + ½at² si legge v₀ = 10 m/s e a = 10 m/s², quindi all'istante t = 2 s la velocità vale 10 + 10·2 = 30 m/s. È il distrattore E."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un aereo parte da fermo e raggiunge la velocità di 72 km/h dopo aver percorso 100 m con accelerazione costante. L'accelerazione dell'aereo è pari a …… m/s²",
+  "options": [
+   { "text": "2", "isCorrect": true },
+   { "text": "2 m/s²", "isCorrect": true },
+   { "text": "2 m/s2", "isCorrect": true }
+  ],
+  "spiegazione": "Prima la conversione: 72 : 3,6 = **20 m/s**. Nei quesiti di questo test i dati sono scelti perché le conversioni vengano immediate.\n\nIl tempo non è noto, quindi si usa la legge senza il tempo, v² = v₀² + 2as, con v₀ = 0:\n\n20² = 2 · a · 100 → 400 = 200a → a = **2 m/s²**\n\nTradurre sempre i km/h in m/s **prima** di sostituire: con 72 al posto di 20 verrebbe un numero senza senso."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una metropolitana parte da ferma e accelera con accelerazione costante di 2 m/s² per la prima metà di un percorso lungo 800 m; nella seconda metà decelera con la stessa intensità fino a fermarsi. Quanto dura il viaggio tra le due stazioni?",
+  "options": [
+   { "text": "20 s", "isCorrect": false },
+   { "text": "30 s", "isCorrect": false },
+   { "text": "40 s", "isCorrect": true },
+   { "text": "50 s", "isCorrect": false },
+   { "text": "60 s", "isCorrect": false }
+  ],
+  "spiegazione": "Il viaggio è **simmetrico**: metà in accelerazione, metà in frenata, con la stessa intensità. Basta quindi studiare la prima metà e raddoppiare.\n\nPrima metà: 400 m con a = 2 m/s², partendo da fermo.\nv² = 2as = 2 · 2 · 400 = 1600 → v = 40 m/s, la velocità massima, raggiunta a metà percorso.\nTempo di accelerazione: t = v/a = 40 : 2 = 20 s.\n\nLa frenata è identica: altri 20 s. In tutto **40 s**.\n\nLa simmetria è la chiave: riconoscerla evita di impostare due equazioni."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un'automobile percorre con accelerazione costante un tratto di 40 m in 4 s. Alla fine del tratto viaggia a 15 m/s. All'inizio del tratto la sua velocità era di …… m/s",
+  "options": [
+   { "text": "5", "isCorrect": true },
+   { "text": "5 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "Nel moto uniformemente accelerato la velocità media è la **media fra la velocità iniziale e quella finale**: v media = (v₀ + v)/2. È vero solo perché l'accelerazione è costante.\n\nDai dati, v media = 40 : 4 = 10 m/s. Quindi:\n\n10 = (v₀ + 15)/2 → 20 = v₀ + 15 → v₀ = **5 m/s**\n\nSi può arrivarci anche con le due leggi del moto mettendo a sistema, ma la media delle velocità è la via breve — e in un test senza calcolatrice la via breve conta."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un treno transita per la stazione A alla velocità di 36 km/h e deve raggiungere la stazione B, distante 400 m, dopo 20 s. Supponendo un'accelerazione costante, quale accelerazione deve mantenere per rispettare l'orario?",
+  "options": [
+   { "text": "0,5 m/s²", "isCorrect": false },
+   { "text": "1 m/s²", "isCorrect": true },
+   { "text": "1,5 m/s²", "isCorrect": false },
+   { "text": "2 m/s²", "isCorrect": false },
+   { "text": "3 m/s²", "isCorrect": false }
+  ],
+  "spiegazione": "Conversione: 36 : 3,6 = **10 m/s**.\n\nQui sono noti spazio e tempo, quindi serve la legge oraria completa, s = v₀t + ½at²:\n\n400 = 10 · 20 + ½ · a · 20² = 200 + 200a\n200 = 200a → a = **1 m/s²**\n\nIl termine v₀t vale 200 m: è la strada che il treno farebbe **senza** accelerare. L'accelerazione deve produrre i 200 m mancanti."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un treno viaggia per 2 km alla velocità costante di 20 m/s; successivamente viene uniformemente decelerato per 1 km fino a fermarsi. Un secondo treno percorre l'intero tragitto di 3 km nello stesso tempo, partendo da fermo, accelerando uniformemente fino alla velocità massima e poi decelerando uniformemente fino a fermarsi. La velocità massima del secondo treno è …… m/s",
+  "options": [
+   { "text": "30", "isCorrect": true },
+   { "text": "30 m/s", "isCorrect": true }
+  ],
+  "spiegazione": "Prima il tempo del **primo** treno, un tratto alla volta.\n\n- Tratto uniforme: 2000 : 20 = 100 s.\n- Frenata: la velocità passa da 20 a 0 m/s, quindi in media 10 m/s; il tempo è 1000 : 10 = 100 s.\n\nIn tutto **200 s**.\n\nIl **secondo** treno parte da fermo, sale fino a v max e torna a zero: il suo grafico velocità-tempo è un **triangolo** di base 200 s e altezza v max. L'area è lo spazio percorso:\n\n3000 = ½ · 200 · v max → v max = **30 m/s**\n\nLeggere il moto come area sotto il grafico evita di separare la fase di accelerazione da quella di frenata, che qui non sono nemmeno note."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un paracadutista cade da fermo in caduta libera per 45 m prima che si apra il paracadute. Qual è la sua velocità nell'istante in cui si apre il paracadute? (trascura la resistenza dell'aria e assumi g = 10 m/s²)",
+  "options": [
+   { "text": "10 m/s", "isCorrect": false },
+   { "text": "20 m/s", "isCorrect": false },
+   { "text": "30 m/s", "isCorrect": true },
+   { "text": "40 m/s", "isCorrect": false },
+   { "text": "50 m/s", "isCorrect": false }
+  ],
+  "spiegazione": "È noto lo spazio, non il tempo: si usa la legge senza il tempo, con a = g e v₀ = 0.\n\nv² = 2gh = 2 · 10 · 45 = 900 → v = **30 m/s**\n\nSono circa 108 km/h dopo appena 45 m di caduta.\n\nIn questo test si assume **g = 10 m/s²** e si lavora senza calcolatrice, così i risultati vengono interi; con il valore più preciso, 9,8 m/s², verrebbe 29,7 m/s."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un sasso viene lasciato cadere da fermo nell'imboccatura di un pozzo e raggiunge il fondo dopo 4 secondi. Trascurando la resistenza dell'aria e assumendo g = 10 m/s², la profondità del pozzo è …… m",
+  "options": [
+   { "text": "80", "isCorrect": true },
+   { "text": "80 m", "isCorrect": true }
+  ],
+  "spiegazione": "Caduta da fermo: h = ½gt².\n\nh = ½ · 10 · 4² = 5 · 16 = **80 m**\n\nIl tempo è **al quadrato**: raddoppiando la durata della caduta la profondità quadruplica. In 2 s il sasso avrebbe fatto 20 m, non 40.\n\nErrore da evitare: calcolare la velocità finale (40 m/s) e moltiplicarla per i 4 s, ottenendo 160 m. Quella velocità il sasso ce l'ha solo all'arrivo; la velocità **media** è la metà, 20 m/s, e 20 · 4 = 80 m."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Una palla viene lanciata verticalmente verso il basso da un'altezza di 40 m con velocità iniziale di 10 m/s. Quale velocità raggiunge un istante prima di toccare il suolo? (trascura la resistenza dell'aria e assumi g = 10 m/s²)",
+  "options": [
+   { "text": "10 m/s", "isCorrect": false },
+   { "text": "20 m/s", "isCorrect": false },
+   { "text": "30 m/s", "isCorrect": true },
+   { "text": "40 m/s", "isCorrect": false },
+   { "text": "50 m/s", "isCorrect": false }
+  ],
+  "spiegazione": "La palla **non** parte da ferma: è lanciata verso il basso, quindi v₀ = 10 m/s va tenuta nel conto. Prendendo il verso del moto, cioè verso il basso, come positivo:\n\nv² = v₀² + 2gh = 10² + 2 · 10 · 40 = 100 + 800 = 900 → v = **30 m/s**\n\nDue osservazioni utili:\n\n- lasciata cadere da ferma arriverebbe a 28,3 m/s: i 10 m/s iniziali aggiungono poco, perché nella formula entrano i **quadrati**;\n- sommare 10 m/s alla velocità di una caduta da fermo è sbagliato: le velocità non si sommano così quando c'è un'accelerazione di mezzo."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Il grafico della velocità in funzione del tempo di un'automobile è fatto così: da 0 a 20 s la velocità resta costante a 10 m/s; da 20 a 40 s cresce uniformemente da 10 a 20 m/s; da 40 a 60 s resta costante a 20 m/s; da 60 a 80 s scende uniformemente da 20 a 10 m/s; da 80 a 100 s resta costante a 10 m/s. Qual è la distanza complessivamente percorsa nei primi 60 secondi?",
+  "options": [
+   { "text": "600 m", "isCorrect": false },
+   { "text": "700 m", "isCorrect": false },
+   { "text": "800 m", "isCorrect": false },
+   { "text": "900 m", "isCorrect": true },
+   { "text": "1000 m", "isCorrect": false }
+  ],
+  "spiegazione": "La distanza è l'**area sotto il grafico velocità-tempo**, calcolata un tratto alla volta — e solo nei primi 60 s, non su tutto il grafico.\n\n- Da 0 a 20 s, rettangolo: 20 · 10 = 200 m\n- Da 20 a 40 s, trapezio: (10 + 20) · 20 : 2 = 300 m\n- Da 40 a 60 s, rettangolo: 20 · 20 = 400 m\n\nTotale: 200 + 300 + 400 = **900 m**\n\nPer il tratto che sale si può anche ragionare con la velocità media, (10 + 20)/2 = 15 m/s, e 15 · 20 = 300 m: è lo stesso conto del trapezio."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "All'istante in cui il semaforo diventa verde, un'automobile parte da ferma con accelerazione costante di 2 m/s². Nello stesso istante un autocarro, che viaggia a velocità costante di 10 m/s, raggiunge e sorpassa l'automobile. L'automobile sorpassa l'autocarro a una distanza dal punto di partenza pari a …… m",
+  "options": [
+   { "text": "100", "isCorrect": true },
+   { "text": "100 m", "isCorrect": true }
+  ],
+  "spiegazione": "Due moti diversi che partono nello stesso istante dallo stesso punto: il sorpasso avviene quando le **posizioni coincidono**.\n\nAutomobile (uniformemente accelerata, da ferma): s = ½ · 2 · t² = t²\nAutocarro (uniforme): s = 10t\n\nt² = 10t → t(t − 10) = 0\n\nLa soluzione t = 0 è l'istante della partenza, quando sono affiancati; quella buona è **t = 10 s**. La posizione si trova con la legge più comoda, quella dell'autocarro: s = 10 · 10 = **100 m**.\n\nControllo con l'altra legge: t² = 10² = 100 m. Torna.\n\nIn quell'istante l'automobile viaggia a 20 m/s, cioè al doppio della velocità dell'autocarro: in un moto che parte da fermo la velocità finale è il doppio di quella media."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un corpo viene lanciato verticalmente verso l'alto con velocità iniziale di 20 m/s. Quanto tempo impiega a raggiungere la massima altezza? (trascura la resistenza dell'aria e assumi g = 10 m/s²)",
+  "options": [
+   { "text": "1 s", "isCorrect": false },
+   { "text": "2 s", "isCorrect": true },
+   { "text": "3 s", "isCorrect": false },
+   { "text": "4 s", "isCorrect": false },
+   { "text": "5 s", "isCorrect": false }
+  ],
+  "spiegazione": "«Massima altezza» si traduce in una condizione sola: **velocità nulla**. La gravità toglie 10 m/s ogni secondo, quindi da v = v₀ − gt:\n\n0 = 20 − 10t → t = **2 s**\n\nDue conseguenze da ricordare:\n\n- la discesa fino al punto di partenza dura altrettanto, quindi il volo completo è di 4 s — chi risponde 4 s ha calcolato il tempo totale, non quello di salita;\n- l'altezza massima è h = ½ · 10 · 2² = 20 m, e il corpo torna a terra con la stessa velocità con cui è partito, 20 m/s."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Due locomotive viaggiano una incontro all'altra, entrambe alla velocità di 20 m/s. Quando distano 200 m, i macchinisti azionano contemporaneamente i freni. La locomotiva A decelera con accelerazione costante di 2 m/s². Qual è la minima accelerazione (in modulo) che deve avere la locomotiva B affinché le due locomotive riescano entrambe a fermarsi senza scontrarsi?",
+  "options": [
+   { "text": "0,5 m/s²", "isCorrect": false },
+   { "text": "1 m/s²", "isCorrect": false },
+   { "text": "2 m/s²", "isCorrect": true },
+   { "text": "3 m/s²", "isCorrect": false },
+   { "text": "4 m/s²", "isCorrect": false }
+  ],
+  "spiegazione": "Non si scontrano se la **somma dei due spazi di arresto** non supera i 200 m che le separano.\n\nSpazio di arresto, da v² = v₀² − 2as con v = 0: s = v₀²/(2a).\n\nLocomotiva A: s = 20² : (2 · 2) = 400 : 4 = 100 m.\nRestano 100 m per la locomotiva B, che quindi deve fermarsi al più in quello spazio:\n\n100 = 400 : (2 · a) → 200a = 400 → a = **2 m/s²**\n\nÈ il valore **minimo**: con una frenata più energica B si ferma prima e tanto meglio; con una più debole lo spazio non basta.\n\nNota che il tempo non serve mai, e che le due locomotive si fermano **ciascuna per conto propria**: non è un problema di moto relativo, è la somma di due spazi di arresto."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "COMPLETAMENTO",
+  "text": "Un punto si muove di moto rettilineo con la legge oraria x(t) = 3t², con x espresso in mm e t in s. La posizione all'istante t = 2 s è …… mm (inserisci il valore come numero intero, arrotondando se necessario)",
+  "options": [
+   { "text": "12", "isCorrect": true },
+   { "text": "12 mm", "isCorrect": true }
+  ],
+  "spiegazione": "Basta sostituire il tempo nella legge oraria:\n\nx(2) = 3 · 2² = 3 · 4 = **12 mm**\n\nL'ordine delle operazioni è tutto: **prima il quadrato, poi la moltiplicazione**. Chi calcola (3 · 2)² ottiene 36.\n\nDa notare: l'unità qui è il **millimetro**, non il metro. Confrontando con s = ½at² si legge ½a = 3, cioè a = 6 mm/s²."
+ },
+ {
+  "subject": "Fisica",
+  "topic": "SF-FIS-02-L01",
+  "type": "MULTIPLE_CHOICE",
+  "text": "Un corpo passa da fermo a una velocità di 20 m/s in 4 s, con accelerazione costante. Quanto vale l'accelerazione?",
+  "options": [
+   { "text": "2 m/s²", "isCorrect": false },
+   { "text": "5 m/s²", "isCorrect": true },
+   { "text": "5 m/s", "isCorrect": false },
+   { "text": "80 m/s²", "isCorrect": false },
+   { "text": "0,2 m/s²", "isCorrect": false }
+  ],
+  "spiegazione": "Dalla definizione, a = Δv/Δt, con partenza da ferma:\n\na = 20 : 4 = **5 m/s²**\n\nQui contano anche le **unità di misura**: 5 m/s è un numero giusto con l'unità sbagliata, e un'accelerazione non si misura in m/s. Il distrattore da 80 m/s² viene da una moltiplicazione al posto della divisione, quello da 0,2 m/s² dalla divisione fatta al contrario (4 : 20).\n\nControllo del significato: 5 m/s² vuol dire «5 m/s in più ogni secondo»; in 4 secondi, 4 × 5 = 20 m/s. Torna."
+ }
+]
