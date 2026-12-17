@@ -56,3 +56,7 @@ next-env.d.ts
 # elenco studenti: contiene nomi ed email, dati personali
 /studenti.txt
 /studenti-*.txt
+
+# credenziali e messaggi da consegnare: nomi, email e password degli studenti
+/messaggi-whatsapp-*
+/credenziali-*
