@@ -9,7 +9,14 @@ const initialState: ActionState = {};
 export function StudentRow({
   student,
 }: {
-  student: { id: string; name: string; email: string; attemptCount: number; createdAt: string };
+  student: {
+    id: string;
+    name: string;
+    email: string;
+    attemptCount: number;
+    createdAt: string;
+    accountDiProva: boolean;
+  };
 }) {
   const [showReset, setShowReset] = useState(false);
   const [state, formAction, isPending] = useActionState(resetStudentPassword, initialState);
@@ -24,6 +31,11 @@ export function StudentRow({
           >
             {student.name}
           </Link>
+          {/* Gli account di prova restano qui, dove si amministrano, ma fuori
+              dall'appello: vedi classeDi in src/lib/presenze.ts. */}
+          {student.accountDiProva && (
+            <span className="pill ml-2 bg-line text-foreground">di prova</span>
+          )}
           <p className="text-xs text-muted">{student.email}</p>
         </div>
         <div className="flex items-center gap-3">

@@ -72,3 +72,19 @@ export const COLORE: Record<StatoPresenza, string> = {
   RITARDO: "bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200",
   ASSENTE: "bg-red-100 text-red-800 dark:bg-red-500/15 dark:text-red-300",
 };
+
+/**
+ * Chi fa parte della classe quando si fa l'appello.
+ *
+ * Sta qui, in una funzione sola, perché lo stesso elenco lo chiedono quattro
+ * punti diversi — la pagina degli appelli, quella della singola lezione, il
+ * salvataggio e il riepilogo — e se uno dei quattro contasse una persona in
+ * più o in meno i numeri smetterebbero di tornare proprio fra loro.
+ *
+ * Gli account di prova restano fuori: entrano e funzionano come gli altri, ma
+ * un finto studente da segnare a ogni lezione è una riga che l'insegnante
+ * impara a saltare, ed è così che poi si salta quella giusta.
+ */
+export function classeDi(trackId: string) {
+  return { role: "STUDENT" as const, track: trackId, accountDiProva: false };
+}

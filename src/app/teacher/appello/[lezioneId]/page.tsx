@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { EmptyState } from "@/components/EmptyState";
 import { requireTeacherTrack } from "@/lib/track-docente";
 import { FUSO, durata } from "@/lib/lezioni";
-import { STATO_INIZIALE, isStatoPresenza } from "@/lib/presenze";
+import { STATO_INIZIALE, classeDi, isStatoPresenza } from "@/lib/presenze";
 import { AppelloForm, type VoceAppello } from "./AppelloForm";
 
 /*
@@ -49,7 +49,7 @@ export default async function AppelloLezionePage({
   if (!lezione || lezione.track !== trackId) notFound();
 
   const studenti = await prisma.user.findMany({
-    where: { role: "STUDENT", track: trackId },
+    where: classeDi(trackId),
     orderBy: { name: "asc" },
     select: { id: true, name: true },
   });

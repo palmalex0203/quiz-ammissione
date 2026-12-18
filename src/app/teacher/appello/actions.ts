@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { requireTeacherTrack } from "@/lib/track-docente";
-import { isStatoPresenza } from "@/lib/presenze";
+import { classeDi, isStatoPresenza } from "@/lib/presenze";
 
 /*
  * Il salvataggio dell'appello.
@@ -40,7 +40,7 @@ export async function salvaAppello(
   // Gli studenti di questo corso: l'elenco che comanda è questo, non quello
   // arrivato dal modulo. Una riga per qualcuno che non è della classe si butta.
   const studenti = await prisma.user.findMany({
-    where: { role: "STUDENT", track: trackId },
+    where: classeDi(trackId),
     select: { id: true },
   });
   const ammessi = new Set(studenti.map((s) => s.id));

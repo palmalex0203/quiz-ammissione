@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { FUSO } from "@/lib/lezioni";
-import { conta, percentuale } from "@/lib/presenze";
+import { classeDi, conta, percentuale } from "@/lib/presenze";
 
 /*
  * I numeri del riepilogo annuale, in un posto solo.
@@ -64,7 +64,7 @@ export async function riepilogoAnnuale(trackId: string, annoChiesto?: string): P
       select: { id: true, data: true, presenze: { select: { studenteId: true, stato: true } } },
     }),
     prisma.user.findMany({
-      where: { role: "STUDENT", track: trackId },
+      where: classeDi(trackId),
       orderBy: { name: "asc" },
       select: { id: true, name: true },
     }),

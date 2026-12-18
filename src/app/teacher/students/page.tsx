@@ -43,6 +43,7 @@ export default async function StudentsPage() {
                 name: student.name,
                 email: student.email,
                 attemptCount: student._count.attempts,
+                accountDiProva: student.accountDiProva,
                 createdAt: student.createdAt.toISOString(),
               }}
             />

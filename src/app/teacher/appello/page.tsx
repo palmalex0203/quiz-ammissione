@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { EmptyState } from "@/components/EmptyState";
 import { requireTeacherTrack } from "@/lib/track-docente";
 import { FUSO } from "@/lib/lezioni";
-import { conta } from "@/lib/presenze";
+import { classeDi, conta } from "@/lib/presenze";
 
 /*
  * L'appello, lezione per lezione.
@@ -32,7 +32,7 @@ export default async function AppelloPage() {
       },
     }),
     prisma.user.findMany({
-      where: { role: "STUDENT", track: trackId },
+      where: classeDi(trackId),
       orderBy: { name: "asc" },
       select: { id: true, name: true },
     }),
