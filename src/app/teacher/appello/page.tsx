@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { EmptyState } from "@/components/EmptyState";
 import { requireTeacherTrack } from "@/lib/track-docente";
 import { FUSO } from "@/lib/lezioni";
-import { conta, percentuale } from "@/lib/presenze";
+import { conta } from "@/lib/presenze";
 
 /*
  * L'appello, lezione per lezione.
@@ -40,31 +40,25 @@ export default async function AppelloPage() {
 
   const fatti = lezioni.filter((l) => l.presenze.length > 0);
 
-  // Il riepilogo per studente: presenze sulle lezioni di cui l'appello c'è.
-  // Una lezione senza appello non entra nel conto di nessuno (vedi
-  // src/lib/presenze.ts).
-  const riepilogo = studenti
-    .map((s) => {
-      const sue = fatti
-        .map((l) => l.presenze.find((p) => p.studenteId === s.id))
-        .filter((p) => p !== undefined);
-      const c = conta(sue);
-      return { ...s, su: sue.length, presenti: c.presenti, ritardi: c.ritardi, assenti: c.assenti };
-    })
-    .sort((a, b) => b.assenti - a.assenti || a.name.localeCompare(b.name, "it"));
 
   const oggi = new Date().toLocaleDateString("it-IT", { timeZone: FUSO });
 
   return (
     <div className="flex flex-col gap-6">
-      <div>
-        <h1 className="page-title">Appello</h1>
-        <p className="mt-1 text-sm text-muted">
-          {track.label} · {studenti.length} {studenti.length === 1 ? "studente" : "studenti"} ·{" "}
-          {lezioni.length === 0
-            ? "ancora nessuna lezione."
-            : `${fatti.length} ${fatti.length === 1 ? "appello fatto" : "appelli fatti"} su ${lezioni.length} ${lezioni.length === 1 ? "lezione" : "lezioni"}.`}
-        </p>
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h1 className="page-title">Appello</h1>
+          <p className="mt-1 text-sm text-muted">
+            {track.label} · {studenti.length} {studenti.length === 1 ? "studente" : "studenti"} ·{" "}
+            {lezioni.length === 0
+              ? "ancora nessuna lezione."
+              : `${fatti.length} ${fatti.length === 1 ? "appello fatto" : "appelli fatti"} su ${lezioni.length} ${lezioni.length === 1 ? "lezione" : "lezioni"}.`}
+          </p>
+        </div>
+
+        <Link href="/teacher/appello/riepilogo" className="btn btn-sm btn-soft">
+          Riepilogo annuale
+        </Link>
       </div>
 
       {lezioni.length === 0 ? (
@@ -130,45 +124,6 @@ export default async function AppelloPage() {
         </ul>
       )}
 
-      {fatti.length > 0 && studenti.length > 0 && (
-        <section className="card p-5 sm:p-7">
-          <h2 className="text-base font-semibold">Riepilogo per studente</h2>
-          <p className="mt-1 text-sm text-muted">
-            Su {fatti.length} {fatti.length === 1 ? "lezione" : "lezioni"} di cui l&apos;appello è
-            stato fatto. In cima chi ha più assenze.
-          </p>
-
-          <div className="mt-4 overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead className="text-left text-xs uppercase tracking-wide text-muted">
-                <tr>
-                  <th className="py-2 pr-4 font-medium">Studente</th>
-                  <th className="py-2 pr-4 font-medium">Presenze</th>
-                  <th className="py-2 pr-4 font-medium">Ritardi</th>
-                  <th className="py-2 pr-4 font-medium">Assenze</th>
-                  <th className="py-2 font-medium">Frequenza</th>
-                </tr>
-              </thead>
-              <tbody>
-                {riepilogo.map((s) => {
-                  const pct = percentuale(s.presenti, s.su);
-                  return (
-                    <tr key={s.id} className="border-t border-line">
-                      <td className="py-2 pr-4">{s.name}</td>
-                      <td className="py-2 pr-4 tabular-nums">
-                        {s.presenti}/{s.su}
-                      </td>
-                      <td className="py-2 pr-4 tabular-nums">{s.ritardi || "—"}</td>
-                      <td className="py-2 pr-4 tabular-nums">{s.assenti || "—"}</td>
-                      <td className="py-2 tabular-nums">{pct === null ? "—" : `${pct}%`}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      )}
     </div>
   );
 }
