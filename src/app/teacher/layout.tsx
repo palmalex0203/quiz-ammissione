@@ -15,6 +15,7 @@ const LINKS: NavLink[] = [
   { href: "/teacher/banca", label: "Banca domande", icon: "grid", short: "Banca" },
   { href: "/teacher/appunti", label: "Appunti", icon: "book" },
   { href: "/teacher/lezioni", label: "Lezioni", icon: "video" },
+  { href: "/teacher/appello", label: "Appello", icon: "check" },
   { href: "/teacher/results", label: "Risultati", icon: "chart", short: "Esiti" },
   { href: "/teacher/openday", label: "Open day", icon: "target", short: "Open" },
 ];

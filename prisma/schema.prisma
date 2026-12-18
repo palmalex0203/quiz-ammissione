@@ -51,6 +51,9 @@ model User {
   testsCreated Test[]           @relation("TestCreator")
   assignments  TestAssignment[]
   attempts     Attempt[]
+  // Le presenze: quelle dello studente, e gli appelli fatti dal docente.
+  presenze     Presenza[]       @relation("PresenzeStudente")
+  appelli      Presenza[]       @relation("PresenzeDocente")
 }
 
 model Test {
@@ -350,8 +353,50 @@ model Lezione {
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
+  presenze Presenza[]
+
   @@index([track, isPublished])
   @@index([topic])
+}
+
+// L'appello di una lezione: una riga per studente.
+//
+// Le righe si scrivono tutte insieme quando l'insegnante salva, anche quelle
+// degli assenti. Così «nessuna riga» vuol dire «appello non fatto», che è una
+// cosa diversa da «tutti assenti» — e sono proprio i due casi che un registro
+// non deve mai confondere.
+//
+// Lo stato è una stringa e non un enum, come il resto dello schema: aggiungere
+// un caso (un permesso, un'uscita anticipata) non deve costare una migrazione
+// del tipo. I valori ammessi e le loro etichette stanno in src/lib/presenze.ts.
+model Presenza {
+  id        String  @id @default(cuid())
+  lezioneId String
+  lezione   Lezione @relation(fields: [lezioneId], references: [id], onDelete: Cascade)
+
+  // Se l'account dello studente viene cancellato spariscono anche le sue
+  // presenze: righe di registro di cui non si sa più di chi sono non servono.
+  studenteId String
+  studente   User   @relation("PresenzeStudente", fields: [studenteId], references: [id], onDelete: Cascade)
+
+  /// PRESENTE, ASSENTE o RITARDO: vedi src/lib/presenze.ts.
+  stato String
+  /// Una riga di spiegazione quando serve: «giustificata», «entrata alle 16».
+  nota  String?
+
+  // Chi ha fatto l'appello, per sapere a chi chiedere quando un dato non torna.
+  // Se quell'account sparisce la presenza resta: è il registro della classe,
+  // non del docente.
+  registrataDaId String?
+  registrataDa   User?   @relation("PresenzeDocente", fields: [registrataDaId], references: [id], onDelete: SetNull)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Uno studente ha una presenza sola per lezione: è quello che rende
+  // ripetibile il salvataggio, che riscrive le righe già esistenti.
+  @@unique([lezioneId, studenteId])
+  @@index([studenteId])
 }
 
 // Il test di valutazione iniziale, fatto il primo giorno di corso senza account.

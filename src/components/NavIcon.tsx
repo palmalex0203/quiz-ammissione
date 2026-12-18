@@ -1,4 +1,4 @@
-export type IconName = "target" | "grid" | "chart" | "home" | "users" | "docs" | "book" | "video";
+export type IconName = "target" | "grid" | "chart" | "home" | "users" | "docs" | "book" | "video" | "check";
 
 /**
  * Icone della navigazione: tratto semplice, stessa griglia da 24, così le voci
@@ -64,6 +64,15 @@ export function NavIcon({ name, className = "h-[1.15rem] w-[1.15rem]" }: { name:
         <>
           <rect x="3" y="5" width="18" height="14" rx="2.5" />
           <path d="M10.5 9.5 14.5 12l-4 2.5z" />
+        </>
+      )}
+      {/* Appello: la lista con la spunta. Il simbolo e la cosa che si fa in
+          pagina, segnare chi c'e, non il foglio su cui la si scrive. */}
+      {name === "check" && (
+        <>
+          <path d="M8 4.5h5.5A1.5 1.5 0 0 1 15 6v0a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 6v0" />
+          <path d="M15.5 6H18a1.5 1.5 0 0 1 1.5 1.5v11A1.5 1.5 0 0 1 18 20H6a1.5 1.5 0 0 1-1.5-1.5v-11A1.5 1.5 0 0 1 6 6h2.5" />
+          <path d="m8.8 13 2 2 4.4-4.4" />
         </>
       )}
       {name === "docs" && (
